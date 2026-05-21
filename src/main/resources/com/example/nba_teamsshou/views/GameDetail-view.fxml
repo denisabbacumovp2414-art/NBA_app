@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Детальная карточка матча: команды, счет, четверти, факты и статистика игроков. -->
+<BorderPane styleClass="mainContainer gameDetailPage"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.nba_teamsshou.controllers.GameDetailController">
+    <top>
+        <VBox spacing="12.0" styleClass="gameDetailHeader">
+            <children>
+                <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="gameDetailCompetitionBar">
+                    <children>
+                        <ImageView fitHeight="28.0"
+                                   fitWidth="18.0"
+                                   preserveRatio="true"
+                                   smooth="true"
+                                   styleClass="gameDetailLeagueLogo">
+                            <image>
+                                <Image url="@../images/nba-logo.png"/>
+                            </image>
+                        </ImageView>
+                        <Label fx:id="competitionLabel" text="-" styleClass="gameDetailCompetitionTitle"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                    </children>
+                </HBox>
+                <VBox alignment="CENTER" spacing="16.0" styleClass="gameScoreboardCard">
+                    <children>
+                        <VBox alignment="CENTER" spacing="5.0">
+                            <children>
+                                <Label fx:id="dateTimeLabel" text="-" styleClass="matchDateText"/>
+                                <Label fx:id="seasonLabel" text="-" styleClass="matchRoundText"/>
+                                <Label fx:id="statusLabel" text="-" styleClass="matchStatusText"/>
+                            </children>
+                        </VBox>
+                        <HBox alignment="CENTER" spacing="34.0" styleClass="matchScoreRow">
+                            <children>
+                                <VBox alignment="CENTER" spacing="10.0" HBox.hgrow="ALWAYS" styleClass="matchTeamBlock">
+                                    <children>
+                                        <StackPane minHeight="150.0" minWidth="150.0" prefHeight="150.0" prefWidth="150.0" styleClass="matchLogoShell">
+                                            <children>
+                                                <ImageView fx:id="homeLogoImageView"
+                                                           fitHeight="126.0"
+                                                           fitWidth="126.0"
+                                                           managed="false"
+                                                           preserveRatio="true"
+                                                           smooth="true"
+                                                           visible="false"/>
+                                                <StackPane fx:id="homeLogoFallbackPane"
+                                                           minHeight="126.0"
+                                                           minWidth="126.0"
+                                                           prefHeight="126.0"
+                                                           prefWidth="126.0"
+                                                           styleClass="detailLogoFallback">
+                                                    <children>
+                                                        <VBox alignment="CENTER" spacing="4.0">
+                                                            <children>
+                                                                <Label fx:id="homeLogoInitialsLabel" text="-" styleClass="detailLogoInitials"/>
+                                                                <Label fx:id="homeLogoNameLabel" text="-" styleClass="detailLogoName"/>
+                                                            </children>
+                                                        </VBox>
+                                                    </children>
+                                                </StackPane>
+                                            </children>
+                                        </StackPane>
+                                        <Label fx:id="homeTeamLabel" text="-" wrapText="true" styleClass="matchTeamName"/>
+                                        <Label fx:id="homeCityLabel" text="-" wrapText="true" styleClass="matchTeamCity"/>
+                                    </children>
+                                </VBox>
+                                <VBox alignment="CENTER" spacing="12.0" minWidth="260.0" styleClass="matchScoreCenter">
+                                    <children>
+                                        <Label fx:id="scoreLabel" text="-" styleClass="matchScoreText"/>
+                                        <HBox alignment="CENTER" spacing="22.0" styleClass="matchScoreMiniGrid">
+                                            <children>
+                                                <VBox alignment="CENTER" spacing="4.0">
+                                                    <children>
+                                                        <Label text="HOME" styleClass="matchScoreMiniHead"/>
+                                                        <Label fx:id="homeTotalLabel" text="-" styleClass="matchScoreMiniValue"/>
+                                                    </children>
+                                                </VBox>
+                                                <VBox alignment="CENTER" spacing="4.0">
+                                                    <children>
+                                                        <Label text="AWAY" styleClass="matchScoreMiniHead"/>
+                                                        <Label fx:id="awayTotalLabel" text="-" styleClass="matchScoreMiniValue"/>
+                                                    </children>
+                                                </VBox>
+                                            </children>
+                                        </HBox>
+                                        <VBox fx:id="periodScoresBox" alignment="CENTER" spacing="2.0" styleClass="periodScoreList"/>
+                                    </children>
+                                </VBox>
+                                <VBox alignment="CENTER" spacing="10.0" HBox.hgrow="ALWAYS" styleClass="matchTeamBlock">
+                                    <children>
+                                        <StackPane minHeight="150.0" minWidth="150.0" prefHeight="150.0" prefWidth="150.0" styleClass="matchLogoShell">
+                                            <children>
+                                                <ImageView fx:id="awayLogoImageView"
+                                                           fitHeight="126.0"
+                                                           fitWidth="126.0"
+                                                           managed="false"
+                                                           preserveRatio="true"
+                                                           smooth="true"
+                                                           visible="false"/>
+                                                <StackPane fx:id="awayLogoFallbackPane"
+                                                           minHeight="126.0"
+                                                           minWidth="126.0"
+                                                           prefHeight="126.0"
+                                                           prefWidth="126.0"
+                                                           styleClass="detailLogoFallback">
+                                                    <children>
+                                                        <VBox alignment="CENTER" spacing="4.0">
+                                                            <children>
+                                                                <Label fx:id="awayLogoInitialsLabel" text="-" styleClass="detailLogoInitials"/>
+                                                                <Label fx:id="awayLogoNameLabel" text="-" styleClass="detailLogoName"/>
+                                                            </children>
+                                                        </VBox>
+                                                    </children>
+                                                </StackPane>
+                                            </children>
+                                        </StackPane>
+                                        <Label fx:id="awayTeamLabel" text="-" wrapText="true" styleClass="matchTeamName"/>
+                                        <Label fx:id="awayCityLabel" text="-" wrapText="true" styleClass="matchTeamCity"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+                        <Label fx:id="courtLabel" text="-" wrapText="true" styleClass="matchArenaText"/>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="14.0" styleClass="contentPanel gameDetailTables">
+            <children>
+                <HBox spacing="12.0">
+                    <children>
+                        <VBox minHeight="118.0" spacing="8.0" HBox.hgrow="ALWAYS" styleClass="infoPanel gameInsightPanel">
+                            <children>
+                                <Label text="Лучший игрок матча" styleClass="cardTitle"/>
+                                <Label fx:id="bestPlayerLabel" maxHeight="Infinity" text="-" wrapText="true" styleClass="gameInsightText"/>
+                            </children>
+                        </VBox>
+                        <VBox minHeight="118.0" spacing="8.0" HBox.hgrow="ALWAYS" styleClass="infoPanel gameInsightPanel">
+                            <children>
+                                <Label text="Факты матча" styleClass="cardTitle"/>
+                                <Label fx:id="factsLabel" maxHeight="Infinity" text="-" wrapText="true" styleClass="gameInsightText"/>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+                <Label text="Состав команд" styleClass="sectionTitle"/>
+                <TableView fx:id="gameStatsTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="statPlayerColumn" prefWidth="260.0" text="Игрок"/>
+                        <TableColumn fx:id="statTeamColumn" prefWidth="160.0" text="Команда"/>
+                        <TableColumn fx:id="statPositionColumn" prefWidth="110.0" text="Позиция"/>
+                        <TableColumn fx:id="statPointsColumn" prefWidth="100.0" text="PTS"/>
+                        <TableColumn fx:id="statReboundsColumn" prefWidth="100.0" text="REB"/>
+                        <TableColumn fx:id="statAssistsColumn" prefWidth="100.0" text="AST"/>
+                        <TableColumn fx:id="statMinutesColumn" prefWidth="100.0" text="MIN"/>
+                    </columns>
+                </TableView>
+            </children>
+        </VBox>
+    </center>
+    <padding>
+        <Insets bottom="28.0" left="28.0" right="28.0" top="28.0"/>
+    </padding>
+</BorderPane>

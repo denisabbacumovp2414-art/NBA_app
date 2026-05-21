@@ -1,0 +1,82 @@
+﻿@startuml
+title NBA Teams Show - UML Class Diagram
+skinparam classAttributeIconSize 0
+
+class HelloApplication {
+  +start(Stage): void
+}
+
+class mainController {
+  -contentPane: StackPane
+  +showDashboard(): void
+  +showTeams(): void
+  +showPlayers(): void
+  +showGames(): void
+}
+
+package controllers {
+  class DashboardController
+  class TeamController
+  class PlayersController
+  class GameController
+  class AwardsController
+  class PlayerStatsController
+}
+
+class DataBaseConnection {
+  -DB_URL: String
+  +getConnection(): Connection
+}
+
+package db {
+  class DashboardDB
+  class TeamDB
+  class PlayersDB
+  class GameDB
+  class AwardsDB
+  class CompetitionDB
+  class PlayerStatsDB
+}
+
+package models {
+  class Team
+  class Players
+  class Game
+  class Award
+  class Competition
+  class PlayerStats
+  class TeamSeasonStats
+  class PlayerCareerStats
+}
+
+interface ExportableReport {
+  +getFileName(): String
+  +getFormat(): ReportFormat
+  +buildContent(): String
+}
+
+abstract class AbstractReport
+class TeamStatsCsvReport
+class PlayerStatsCsvReport
+class LeagueSummaryTxtReport
+class ReportExportService
+enum ReportFormat
+
+HelloApplication --> mainController : loads
+mainController --> controllers : opens FXML
+controllers --> db : uses
+db --> DataBaseConnection : JDBC
+db --> models : maps ResultSet
+AbstractReport ..|> ExportableReport
+TeamStatsCsvReport --|> AbstractReport
+PlayerStatsCsvReport --|> AbstractReport
+LeagueSummaryTxtReport --|> AbstractReport
+ReportExportService --> ExportableReport : exports
+Players --> Team
+Game --> Team
+Game --> Competition
+PlayerStats --> Game
+PlayerStats --> Players
+Award --> Players
+Award --> Team
+@enduml

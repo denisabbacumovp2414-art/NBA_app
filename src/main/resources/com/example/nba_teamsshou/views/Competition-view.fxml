@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Справочник соревнований, используемый при создании матчей. -->
+<BorderPane styleClass="mainContainer"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.nba_teamsshou.controllers.CompetitionController">
+    <top>
+        <VBox spacing="4.0">
+            <children>
+                <Label text="Турниры" styleClass="pageTitle"/>
+                <Label text="Список соревнований NBA" styleClass="mutedText"/>
+            </children>
+            <padding>
+                <Insets bottom="14.0"/>
+            </padding>
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="10.0" styleClass="contentPanel">
+            <children>
+                <TableView fx:id="competitionTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="competitionIdColumn" prefWidth="120.0" text="ID"/>
+                        <TableColumn fx:id="competitionNameColumn" prefWidth="260.0" text="Название"/>
+                    </columns>
+                </TableView>
+            </children>
+        </VBox>
+    </center>
+    <padding>
+        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0"/>
+    </padding>
+</BorderPane>

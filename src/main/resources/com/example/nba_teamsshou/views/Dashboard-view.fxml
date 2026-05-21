@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Аналитическая панель: KPI-карточки и набор диаграмм по лиге. -->
+<ScrollPane fitToWidth="true"
+            hbarPolicy="NEVER"
+            styleClass="dashboardScrollPane"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.nba_teamsshou.controllers.DashboardController">
+    <content>
+        <VBox spacing="16.0" styleClass="mainContainer dashboardPage">
+            <children>
+                <VBox spacing="5.0" styleClass="dashboardHeader">
+                    <children>
+                        <Label text="Статистика" styleClass="pageTitle"/>
+                        <Label text="Сводка по матчам, командам и игрокам NBA" styleClass="mutedText"/>
+                    </children>
+                </VBox>
+
+                <HBox spacing="12.0" styleClass="dashboardMetricRow">
+                    <children>
+                        <VBox spacing="5.0" HBox.hgrow="ALWAYS" styleClass="dashboardMetricCard">
+                            <children>
+                                <Label text="Команды" styleClass="cardTitle"/>
+                                <Label fx:id="teamsMetricLabel" text="0" styleClass="dashboardMetricValue"/>
+                            </children>
+                        </VBox>
+                        <VBox spacing="5.0" HBox.hgrow="ALWAYS" styleClass="dashboardMetricCard">
+                            <children>
+                                <Label text="Игроки" styleClass="cardTitle"/>
+                                <Label fx:id="playersMetricLabel" text="0" styleClass="dashboardMetricValue"/>
+                            </children>
+                        </VBox>
+                        <VBox spacing="5.0" HBox.hgrow="ALWAYS" styleClass="dashboardMetricCard">
+                            <children>
+                                <Label text="Матчи" styleClass="cardTitle"/>
+                                <Label fx:id="gamesMetricLabel" text="0" styleClass="dashboardMetricValue"/>
+                            </children>
+                        </VBox>
+                        <VBox spacing="5.0" HBox.hgrow="ALWAYS" styleClass="dashboardMetricCard">
+                            <children>
+                                <Label text="Очки всего" styleClass="cardTitle"/>
+                                <Label fx:id="pointsMetricLabel" text="0" styleClass="dashboardMetricValue"/>
+                            </children>
+                        </VBox>
+                        <VBox spacing="5.0" HBox.hgrow="ALWAYS" styleClass="dashboardMetricCard">
+                            <children>
+                                <Label text="Завершены / будущие" styleClass="cardTitle"/>
+                                <Label fx:id="finishedMetricLabel" text="0 / 0" styleClass="dashboardMetricValue"/>
+                            </children>
+                        </VBox>
+                        <VBox spacing="5.0" HBox.hgrow="ALWAYS" styleClass="dashboardMetricCard">
+                            <children>
+                                <Label text="Средний тотал" styleClass="cardTitle"/>
+                                <Label fx:id="averagePointsMetricLabel" text="0.0" styleClass="dashboardMetricValue"/>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+
+                <HBox spacing="12.0" styleClass="dashboardInsightRow">
+                    <children>
+                        <VBox spacing="6.0" HBox.hgrow="ALWAYS" styleClass="dashboardInsightPanel">
+                            <children>
+                                <Label text="Лидер команд" styleClass="cardTitle"/>
+                                <Label fx:id="topTeamLabel" text="-" wrapText="true" styleClass="dashboardInsightValue"/>
+                            </children>
+                        </VBox>
+                        <VBox spacing="6.0" HBox.hgrow="ALWAYS" styleClass="dashboardInsightPanel">
+                            <children>
+                                <Label text="Лучший игрок" styleClass="cardTitle"/>
+                                <Label fx:id="topPlayerLabel" text="-" wrapText="true" styleClass="dashboardInsightValue"/>
+                            </children>
+                        </VBox>
+                        <VBox spacing="6.0" HBox.hgrow="ALWAYS" styleClass="dashboardInsightPanel">
+                            <children>
+                                <Label text="Следующий матч" styleClass="cardTitle"/>
+                                <Label fx:id="nextGameLabel" text="-" wrapText="true" styleClass="dashboardInsightValue"/>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+
+                <GridPane hgap="14.0" vgap="14.0">
+                    <columnConstraints>
+                        <ColumnConstraints percentWidth="50.0"/>
+                        <ColumnConstraints percentWidth="50.0"/>
+                    </columnConstraints>
+                    <children>
+                        <VBox minHeight="330.0" prefHeight="330.0" spacing="8.0" styleClass="dashboardChartPanel" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Статусы матчей" styleClass="dashboardChartTitle"/>
+                                <PieChart fx:id="gameStatusChart" animated="false" labelsVisible="true" VBox.vgrow="ALWAYS"/>
+                            </children>
+                        </VBox>
+                        <VBox minHeight="330.0" prefHeight="330.0" spacing="8.0" styleClass="dashboardChartPanel" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Позиции игроков" styleClass="dashboardChartTitle"/>
+                                <PieChart fx:id="playerPositionChart" animated="false" labelsVisible="true" VBox.vgrow="ALWAYS"/>
+                            </children>
+                        </VBox>
+                        <VBox minHeight="350.0" prefHeight="350.0" spacing="8.0" styleClass="dashboardChartPanel" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                            <children>
+                                <Label text="Победы и поражения команд" styleClass="dashboardChartTitle"/>
+                                <BarChart fx:id="teamRecordChart" animated="false" VBox.vgrow="ALWAYS">
+                                    <xAxis>
+                                        <CategoryAxis/>
+                                    </xAxis>
+                                    <yAxis>
+                                        <NumberAxis/>
+                                    </yAxis>
+                                </BarChart>
+                            </children>
+                        </VBox>
+                        <VBox minHeight="350.0" prefHeight="350.0" spacing="8.0" styleClass="dashboardChartPanel" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                            <children>
+                                <Label text="Топ игроков по очкам" styleClass="dashboardChartTitle"/>
+                                <BarChart fx:id="topScorersChart" animated="false" legendVisible="false" VBox.vgrow="ALWAYS">
+                                    <xAxis>
+                                        <CategoryAxis/>
+                                    </xAxis>
+                                    <yAxis>
+                                        <NumberAxis/>
+                                    </yAxis>
+                                </BarChart>
+                            </children>
+                        </VBox>
+                        <VBox minHeight="350.0" prefHeight="350.0" spacing="8.0" styleClass="dashboardChartPanel" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                            <children>
+                                <Label text="Очки по матчам" styleClass="dashboardChartTitle"/>
+                                <LineChart fx:id="gameTotalsChart" animated="false" createSymbols="true" VBox.vgrow="ALWAYS">
+                                    <xAxis>
+                                        <CategoryAxis/>
+                                    </xAxis>
+                                    <yAxis>
+                                        <NumberAxis/>
+                                    </yAxis>
+                                </LineChart>
+                            </children>
+                        </VBox>
+                        <VBox minHeight="350.0" prefHeight="350.0" spacing="8.0" styleClass="dashboardChartPanel" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                            <children>
+                                <Label text="Атака и защита команд" styleClass="dashboardChartTitle"/>
+                                <BarChart fx:id="teamPointBalanceChart" animated="false" VBox.vgrow="ALWAYS">
+                                    <xAxis>
+                                        <CategoryAxis/>
+                                    </xAxis>
+                                    <yAxis>
+                                        <NumberAxis/>
+                                    </yAxis>
+                                </BarChart>
+                            </children>
+                        </VBox>
+                    </children>
+                </GridPane>
+            </children>
+            <padding>
+                <Insets bottom="24.0" left="24.0" right="24.0" top="24.0"/>
+            </padding>
+        </VBox>
+    </content>
+</ScrollPane>

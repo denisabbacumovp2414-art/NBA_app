@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Детальная карточка награды: трофей, получатель, сезон, описание и текстовый блок. -->
+<BorderPane styleClass="mainContainer awardDetailPage"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.nba_teamsshou.controllers.AwardDetailController">
+    <center>
+        <HBox alignment="TOP_LEFT" spacing="22.0" styleClass="awardDetailLayout">
+            <children>
+                <VBox alignment="TOP_CENTER" spacing="14.0" minWidth="300.0" prefWidth="320.0" maxWidth="340.0" styleClass="awardTrophyColumn">
+                    <children>
+                        <StackPane minHeight="280.0" minWidth="280.0" prefHeight="280.0" prefWidth="280.0" styleClass="detailTrophyShell">
+                            <children>
+                                <ImageView fx:id="awardTrophyImageView"
+                                           fitHeight="248.0"
+                                           fitWidth="248.0"
+                                           managed="false"
+                                           preserveRatio="true"
+                                           smooth="true"
+                                           visible="false"/>
+                                <StackPane fx:id="awardTrophyFallbackPane"
+                                           minHeight="248.0"
+                                           minWidth="248.0"
+                                           prefHeight="248.0"
+                                           prefWidth="248.0"
+                                           styleClass="detailTrophyFallback">
+                                    <children>
+                                        <VBox alignment="CENTER" spacing="8.0">
+                                            <children>
+                                                <Label fx:id="awardTrophyInitialsLabel" text="NBA" styleClass="detailTrophyInitials"/>
+                                                <Label fx:id="awardTrophyNameLabel" text="AWARD" styleClass="detailTrophyName"/>
+                                            </children>
+                                        </VBox>
+                                    </children>
+                                </StackPane>
+                            </children>
+                        </StackPane>
+                        <VBox spacing="8.0" maxWidth="Infinity" styleClass="infoPanel awardRecipientPanel">
+                            <children>
+                                <Label text="Получатель" styleClass="cardTitle"/>
+                                <Label fx:id="awardRecipientLabel" text="-" wrapText="true" maxWidth="Infinity" styleClass="awardDetailMeta"/>
+                                <Label fx:id="awardRecipientMetaLabel" text="-" wrapText="true" maxWidth="Infinity" styleClass="mutedText"/>
+                            </children>
+                        </VBox>
+                    </children>
+                </VBox>
+                <VBox spacing="14.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" styleClass="awardDetailBody">
+                    <children>
+                        <VBox spacing="6.0" maxWidth="Infinity">
+                            <children>
+                                <Label fx:id="awardTitleLabel" text="-" wrapText="true" maxWidth="Infinity" styleClass="awardDetailTitle"/>
+                            </children>
+                        </VBox>
+                        <HBox spacing="12.0" styleClass="awardMetricRow">
+                            <children>
+                                <VBox minWidth="150.0" prefWidth="180.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" styleClass="miniCard awardMetricCard">
+                                    <children>
+                                        <Label text="Сезон" styleClass="cardTitle"/>
+                                        <Label fx:id="awardSeasonLabel" text="-" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox minWidth="150.0" prefWidth="180.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" styleClass="miniCard awardMetricCard">
+                                    <children>
+                                        <Label text="Тип" styleClass="cardTitle"/>
+                                        <Label fx:id="awardTypeLabel" text="-" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox minWidth="150.0" prefWidth="180.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" styleClass="miniCard awardMetricCard">
+                                    <children>
+                                        <Label text="Дата" styleClass="cardTitle"/>
+                                        <Label fx:id="awardDateLabel" text="-" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+                        <VBox spacing="8.0" minHeight="112.0" maxWidth="Infinity" styleClass="infoPanel awardTextPanel">
+                            <children>
+                                <Label text="Описание награды" styleClass="cardTitle"/>
+                                <Label fx:id="awardDescriptionLabel"
+                                       maxWidth="Infinity"
+                                       text="-"
+                                       wrapText="true"
+                                       styleClass="awardDetailText"/>
+                            </children>
+                        </VBox>
+                        <VBox spacing="8.0" minHeight="148.0" maxWidth="Infinity" VBox.vgrow="ALWAYS" styleClass="infoPanel awardTextPanel awardQuotePanel">
+                            <children>
+                                <Label fx:id="recipientTextTitleLabel" text="Текст получателя" styleClass="cardTitle"/>
+                                <Label fx:id="recipientTextLabel"
+                                       maxWidth="Infinity"
+                                       text="-"
+                                       wrapText="true"
+                                       styleClass="awardDetailText"/>
+                            </children>
+                        </VBox>
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+    </center>
+    <padding>
+        <Insets bottom="26.0" left="26.0" right="26.0" top="26.0"/>
+    </padding>
+</BorderPane>

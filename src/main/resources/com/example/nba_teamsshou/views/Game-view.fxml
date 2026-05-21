@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Каталог матчей: поиск, фильтр статуса, таблица и панель предпросмотра. -->
+<BorderPane styleClass="mainContainer gamesDirectoryPage"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.nba_teamsshou.controllers.GameController">
+    <top>
+        <VBox spacing="10.0" styleClass="gamesDirectoryHeader">
+            <children>
+                <Label text="Матчи" styleClass="pageTitle"/>
+                <Label text="Прошедшие и запланированные игры" styleClass="mutedText"/>
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <children>
+                        <TextField fx:id="gameSearchField"
+                                   maxWidth="520.0"
+                                   promptText="Поиск по названию команды"
+                                   styleClass="searchField gamesSearchField"
+                                   HBox.hgrow="ALWAYS"/>
+                        <ComboBox fx:id="gameStatusFilter"
+                                  prefWidth="170.0">
+                            <styleClass>
+                                <String fx:value="combo"/>
+                                <String fx:value="gameFilterCombo"/>
+                            </styleClass>
+                        </ComboBox>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </top>
+    <center>
+        <HBox alignment="TOP_LEFT" spacing="18.0">
+            <children>
+                <VBox spacing="10.0" styleClass="gamesDirectoryPanel">
+                    <children>
+                        <TableView fx:id="gameTable"
+                                   maxWidth="1080.0"
+                                   prefWidth="1080.0"
+                                   styleClass="gamesDirectoryTable"
+                                   VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="gameIdColumn" minWidth="70.0" prefWidth="70.0" text="ID"/>
+                                <TableColumn fx:id="matchupColumn" minWidth="210.0" prefWidth="210.0" text="Матч"/>
+                                <TableColumn fx:id="competitionColumn" minWidth="170.0" prefWidth="170.0" text="Турнир"/>
+                                <TableColumn fx:id="gameDateColumn" minWidth="110.0" prefWidth="110.0" text="Дата"/>
+                                <TableColumn fx:id="gameTimeColumn" minWidth="100.0" prefWidth="100.0" text="Время"/>
+                                <TableColumn fx:id="courtColumn" minWidth="190.0" prefWidth="190.0" text="Площадка"/>
+                                <TableColumn fx:id="scoreColumn" minWidth="100.0" prefWidth="100.0" text="Счёт"/>
+                                <TableColumn fx:id="statusColumn" minWidth="110.0" prefWidth="110.0" text="Статус"/>
+                            </columns>
+                        </TableView>
+                    </children>
+                </VBox>
+                <VBox spacing="14.0" styleClass="gamePreviewPanel matchPreviewPanel" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label text="Выбранный матч" styleClass="sectionTitle"/>
+                        <VBox alignment="CENTER" spacing="9.0" styleClass="matchPreviewMeta">
+                            <children>
+                                <Label fx:id="previewMetaLabel" text="-" wrapText="true" styleClass="matchPreviewDate"/>
+                            </children>
+                        </VBox>
+                        <HBox alignment="CENTER" spacing="18.0" styleClass="gamePreviewTeams matchPreviewScoreboard">
+                            <children>
+                                <VBox alignment="CENTER" spacing="8.0" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <StackPane fx:id="homeLogoPreviewBox" minHeight="78.0" minWidth="78.0"/>
+                                        <Label fx:id="previewHomeTeamLabel" text="-" wrapText="true" styleClass="gamePreviewTeamName"/>
+                                        <Label fx:id="previewHomeCityLabel" text="-" wrapText="true" styleClass="matchPreviewCity"/>
+                                    </children>
+                                </VBox>
+                                <VBox alignment="CENTER" spacing="4.0">
+                                    <children>
+                                        <Label fx:id="previewScoreLabel" text="-" styleClass="gamePreviewScore"/>
+                                        <VBox fx:id="previewPeriodScoresBox" alignment="CENTER" spacing="2.0" styleClass="periodScoreList"/>
+                                    </children>
+                                </VBox>
+                                <VBox alignment="CENTER" spacing="8.0" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <StackPane fx:id="awayLogoPreviewBox" minHeight="78.0" minWidth="78.0"/>
+                                        <Label fx:id="previewAwayTeamLabel" text="-" wrapText="true" styleClass="gamePreviewTeamName"/>
+                                        <Label fx:id="previewAwayCityLabel" text="-" wrapText="true" styleClass="matchPreviewCity"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+                        <VBox spacing="8.0" styleClass="miniCard">
+                            <children>
+                                <Label text="Лучший игрок" styleClass="cardTitle"/>
+                                <Label fx:id="previewBestPlayerLabel" text="-" wrapText="true" styleClass="infoValue"/>
+                            </children>
+                        </VBox>
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+    </center>
+    <padding>
+        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0"/>
+    </padding>
+</BorderPane>

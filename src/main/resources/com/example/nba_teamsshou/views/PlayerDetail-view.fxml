@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Детальная карточка игрока: профиль, фото, средние показатели и история матчей. -->
+<BorderPane styleClass="mainContainer playerDetailPage"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.nba_teamsshou.controllers.PlayerDetailController">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="24.0" styleClass="playerDetailHero">
+            <children>
+                <StackPane minHeight="220.0" minWidth="220.0" prefHeight="220.0" prefWidth="220.0" styleClass="detailPhotoShell">
+                    <children>
+                        <ImageView fx:id="playerPhotoImageView"
+                                   fitHeight="196.0"
+                                   fitWidth="196.0"
+                                   managed="false"
+                                   preserveRatio="true"
+                                   smooth="true"
+                                   visible="false"/>
+                        <StackPane fx:id="playerPhotoFallbackPane"
+                                   minHeight="196.0"
+                                   minWidth="196.0"
+                                   prefHeight="196.0"
+                                   prefWidth="196.0"
+                                   styleClass="detailPhotoFallback">
+                            <children>
+                                <VBox alignment="CENTER" spacing="6.0">
+                                    <children>
+                                        <Label fx:id="playerPhotoInitialsLabel" text="PL" styleClass="detailPhotoInitials"/>
+                                        <Label fx:id="playerPhotoMetaLabel" text="POS" styleClass="detailPhotoMeta"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </StackPane>
+                    </children>
+                </StackPane>
+                <VBox spacing="16.0" HBox.hgrow="ALWAYS">
+                    <children>
+                        <VBox spacing="6.0">
+                            <children>
+                                <Label fx:id="playerNameLabel" text="-" wrapText="true" styleClass="playerDetailTitle"/>
+                                <Label fx:id="playerTeamLabel" text="-" styleClass="playerDetailMeta"/>
+                            </children>
+                        </VBox>
+                        <GridPane hgap="12.0" vgap="12.0">
+                            <children>
+                                <VBox GridPane.columnIndex="0" GridPane.rowIndex="0" minWidth="150.0" styleClass="miniCard">
+                                    <children>
+                                        <Label text="Возраст" styleClass="cardTitle"/>
+                                        <Label fx:id="playerAgeLabel" text="-" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox GridPane.columnIndex="1" GridPane.rowIndex="0" minWidth="150.0" styleClass="miniCard">
+                                    <children>
+                                        <Label text="Позиция" styleClass="cardTitle"/>
+                                        <Label fx:id="playerPositionLabel" text="-" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox GridPane.columnIndex="2" GridPane.rowIndex="0" minWidth="150.0" styleClass="miniCard">
+                                    <children>
+                                        <Label text="Игры" styleClass="cardTitle"/>
+                                        <Label fx:id="playerGamesLabel" text="-" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </GridPane>
+                        <HBox spacing="12.0">
+                            <children>
+                                <VBox minWidth="300.0" styleClass="infoPanel">
+                                    <children>
+                                        <Label text="Средние показатели" styleClass="cardTitle"/>
+                                        <Label fx:id="playerAveragesLabel" text="-" wrapText="true" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox minWidth="300.0" styleClass="infoPanel">
+                                    <children>
+                                        <Label text="Всего" styleClass="cardTitle"/>
+                                        <Label fx:id="playerTotalsLabel" text="-" wrapText="true" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+                <VBox alignment="TOP_RIGHT" spacing="10.0" styleClass="playerDetailActions">
+                    <children>
+                        <MenuButton maxWidth="Infinity" text="Add" styleClass="actionMenu">
+                            <items>
+                                <MenuItem text="Игровую запись" onAction="#handleAddGameStat"/>
+                            </items>
+                        </MenuButton>
+                        <MenuButton maxWidth="Infinity" text="Edit" styleClass="actionMenu">
+                            <items>
+                                <MenuItem text="Игрок" onAction="#handleEditPlayer"/>
+                                <MenuItem text="Игровую запись" onAction="#handleEditGameStat"/>
+                            </items>
+                        </MenuButton>
+                        <MenuButton maxWidth="Infinity" text="Delete" styleClass="dangerActionMenu">
+                            <items>
+                                <MenuItem text="Игрок" onAction="#handleDeletePlayer"/>
+                                <MenuItem text="Игровую запись" onAction="#handleDeleteGameStat"/>
+                            </items>
+                        </MenuButton>
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="14.0" styleClass="contentPanel playerDetailTables">
+            <children>
+                <Label text="История игр" styleClass="sectionTitle"/>
+                <TableView fx:id="playerHistoryTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="historyDateColumn" prefWidth="140.0" text="Дата"/>
+                        <TableColumn fx:id="historyMatchColumn" prefWidth="320.0" text="Матч"/>
+                        <TableColumn fx:id="historyPointsColumn" prefWidth="110.0" text="PTS"/>
+                        <TableColumn fx:id="historyReboundsColumn" prefWidth="110.0" text="REB"/>
+                        <TableColumn fx:id="historyAssistsColumn" prefWidth="110.0" text="AST"/>
+                        <TableColumn fx:id="historyMinutesColumn" prefWidth="110.0" text="MIN"/>
+                    </columns>
+                </TableView>
+            </children>
+        </VBox>
+    </center>
+    <padding>
+        <Insets bottom="28.0" left="28.0" right="28.0" top="28.0"/>
+    </padding>
+</BorderPane>

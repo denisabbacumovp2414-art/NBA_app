@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Каталог команд: поиск, логотипы, таблица и открытие детальной карточки. -->
+<BorderPane styleClass="mainContainer teamsDirectoryPage"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.nba_teamsshou.controllers.TeamController">
+    <top>
+        <VBox spacing="18.0" styleClass="teamsDirectoryHeader">
+            <children>
+                <Label text="Команды" styleClass="pageTitle"/>
+                <TextField fx:id="teamSearchField"
+                           maxWidth="520.0"
+                           promptText="Поиск команды"
+                           styleClass="searchField teamsSearchField"/>
+            </children>
+        </VBox>
+    </top>
+    <center>
+        <HBox alignment="TOP_LEFT" spacing="32.0" styleClass="directoryContent">
+            <children>
+                <VBox spacing="14.0" styleClass="teamsDirectoryPanel">
+                    <children>
+                        <Label text="Список команд" styleClass="sectionTitle"/>
+                        <TableView fx:id="teamTable"
+                                   maxWidth="1060.0"
+                                   prefWidth="1060.0"
+                                   styleClass="teamsDirectoryTable"
+                                   VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="teamLogoColumn" minWidth="108.0" prefWidth="108.0" text=""/>
+                                <TableColumn fx:id="teamIdColumn" minWidth="72.0" prefWidth="72.0" text="ID"/>
+                                <TableColumn fx:id="teamNameColumn" minWidth="220.0" prefWidth="260.0" text="Команда"/>
+                                <TableColumn fx:id="cityColumn" minWidth="220.0" prefWidth="260.0" text="Город"/>
+                                <TableColumn fx:id="arenaColumn" minWidth="260.0" prefWidth="320.0" text="Арена"/>
+                            </columns>
+                        </TableView>
+                    </children>
+                </VBox>
+                <StackPane fx:id="kobePhotoPane"
+                           minWidth="260.0"
+                           prefWidth="520.0"
+                           maxWidth="Infinity"
+                           styleClass="kobePhotoPane"
+                           HBox.hgrow="ALWAYS">
+                    <children>
+                        <ImageView fx:id="kobePhotoImageView"
+                                   fitHeight="720.0"
+                                   fitWidth="560.0"
+                                   preserveRatio="true"
+                                   smooth="true"
+                                   styleClass="kobePhotoImage"/>
+                    </children>
+                </StackPane>
+            </children>
+        </HBox>
+    </center>
+    <padding>
+        <Insets bottom="30.0" left="34.0" right="34.0" top="34.0"/>
+    </padding>
+</BorderPane>

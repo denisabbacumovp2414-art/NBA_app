@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Экран отчетов: режимы команд/игроков, сводные метрики, таблицы и экспорт. -->
+<BorderPane styleClass="mainContainer statsPage"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.nba_teamsshou.controllers.PlayerStatsController">
+    <top>
+        <VBox spacing="14.0" styleClass="statsHeader">
+            <children>
+                <VBox spacing="4.0">
+                    <children>
+                        <Label text="Отчет" styleClass="pageTitle"/>
+                        <Label text="Средние показатели команд и игроков" styleClass="mutedText"/>
+                    </children>
+                </VBox>
+                <HBox spacing="10.0" styleClass="statsModeBar">
+                    <children>
+                        <Button fx:id="teamStatsButton"
+                                onAction="#showTeamStats"
+                                text="Отчет команд"
+                                styleClass="statsModeButton"/>
+                        <Button fx:id="playerStatsButton"
+                                onAction="#showPlayerStats"
+                                text="Отчет игроков"
+                                styleClass="statsModeButton"/>
+                        <TextField fx:id="statsSearchField"
+                                   maxWidth="460.0"
+                                   promptText="Поиск"
+                                   styleClass="searchField statsSearchField"
+                                   HBox.hgrow="ALWAYS"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Button onAction="#exportTeamStatsReport"
+                                text="CSV команды"
+                                styleClass="statsModeButton"/>
+                        <Button onAction="#exportPlayerStatsReport"
+                                text="CSV игроки"
+                                styleClass="statsModeButton"/>
+                        <Button onAction="#exportLeagueSummaryReport"
+                                text="TXT сводка"
+                                styleClass="statsModeButton"/>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </top>
+    <center>
+        <StackPane>
+            <children>
+                <VBox fx:id="teamStatsPanel" spacing="12.0" styleClass="contentPanel statsPanel">
+                    <children>
+                        <TilePane hgap="18.0"
+                                  vgap="16.0"
+                                  prefTileWidth="210.0"
+                                  prefTileHeight="72.0"
+                                  styleClass="statsSummaryGrid">
+                            <children>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Команд" styleClass="cardTitle"/>
+                                        <Label fx:id="teamCountLabel" text="-" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Средние PF" styleClass="cardTitle"/>
+                                        <Label fx:id="leagueAvgForLabel" text="-" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Средние PA" styleClass="cardTitle"/>
+                                        <Label fx:id="leagueAvgAgainstLabel" text="-" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Лучшая команда" styleClass="cardTitle"/>
+                                        <Label fx:id="bestTeamLabel" text="-" wrapText="true" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Лидер PF" styleClass="cardTitle"/>
+                                        <Label fx:id="bestOffenseLabel" text="-" wrapText="true" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Лучшая защита" styleClass="cardTitle"/>
+                                        <Label fx:id="bestDefenseLabel" text="-" wrapText="true" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Лидер +/-" styleClass="cardTitle"/>
+                                        <Label fx:id="bestDiffTeamLabel" text="-" wrapText="true" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </TilePane>
+                        <Label text="Отчет команд" styleClass="sectionTitle"/>
+                        <TableView fx:id="teamStatsTable" styleClass="statsDataTable" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="teamStatsLogoColumn" prefWidth="92.0" text=""/>
+                                <TableColumn fx:id="teamStatsNameColumn" prefWidth="190.0" text="Команда"/>
+                                <TableColumn fx:id="teamStatsGamesColumn" prefWidth="90.0" text="Игры"/>
+                                <TableColumn fx:id="teamStatsRecordColumn" prefWidth="130.0" text="Рекорд"/>
+                                <TableColumn fx:id="teamStatsWinPctColumn" prefWidth="110.0" text="Win %"/>
+                                <TableColumn fx:id="teamStatsForColumn" prefWidth="120.0" text="PF"/>
+                                <TableColumn fx:id="teamStatsAgainstColumn" prefWidth="120.0" text="PA"/>
+                                <TableColumn fx:id="teamStatsDiffColumn" prefWidth="120.0" text="+/-"/>
+                                <TableColumn fx:id="teamStatsSeasonColumn" prefWidth="130.0" text="Сезон"/>
+                            </columns>
+                        </TableView>
+                    </children>
+                </VBox>
+                <VBox fx:id="playerStatsPanel" spacing="12.0" styleClass="contentPanel statsPanel">
+                    <children>
+                        <TilePane hgap="18.0"
+                                  vgap="16.0"
+                                  prefTileWidth="210.0"
+                                  prefTileHeight="72.0"
+                                  styleClass="statsSummaryGrid">
+                            <children>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Игроков" styleClass="cardTitle"/>
+                                        <Label fx:id="playerCountLabel" text="-" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Средние PPG" styleClass="cardTitle"/>
+                                        <Label fx:id="leagueAvgPointsLabel" text="-" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Средние RPG" styleClass="cardTitle"/>
+                                        <Label fx:id="leagueAvgReboundsLabel" text="-" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Средние APG" styleClass="cardTitle"/>
+                                        <Label fx:id="leagueAvgAssistsLabel" text="-" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Лидер PPG" styleClass="cardTitle"/>
+                                        <Label fx:id="bestPlayerLabel" text="-" wrapText="true" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Лидер RPG" styleClass="cardTitle"/>
+                                        <Label fx:id="bestRebounderLabel" text="-" wrapText="true" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox styleClass="summaryMetricCard">
+                                    <children>
+                                        <Label text="Лидер APG" styleClass="cardTitle"/>
+                                        <Label fx:id="bestAssisterLabel" text="-" wrapText="true" styleClass="statsSummaryValue"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </TilePane>
+                        <Label text="Отчет игроков" styleClass="sectionTitle"/>
+                        <TableView fx:id="topPlayersTable" styleClass="statsDataTable" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="topPlayerPhotoColumn" minWidth="86.0" prefWidth="86.0" text=""/>
+                                <TableColumn fx:id="topPlayerNameColumn" prefWidth="210.0" text="Игрок"/>
+                                <TableColumn fx:id="topPlayerTeamColumn" prefWidth="160.0" text="Команда"/>
+                                <TableColumn fx:id="topPlayerPositionColumn" prefWidth="100.0" text="Позиция"/>
+                                <TableColumn fx:id="topPlayerGamesColumn" prefWidth="90.0" text="Игры"/>
+                                <TableColumn fx:id="topPlayerPointsColumn" prefWidth="100.0" text="PPG"/>
+                                <TableColumn fx:id="topPlayerReboundsColumn" prefWidth="100.0" text="RPG"/>
+                                <TableColumn fx:id="topPlayerAssistsColumn" prefWidth="100.0" text="APG"/>
+                                <TableColumn fx:id="topPlayerMinutesColumn" prefWidth="100.0" text="MPG"/>
+                                <TableColumn fx:id="topPlayerTotalPointsColumn" prefWidth="110.0" text="PTS"/>
+                            </columns>
+                        </TableView>
+                    </children>
+                </VBox>
+            </children>
+        </StackPane>
+    </center>
+    <padding>
+        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0"/>
+    </padding>
+</BorderPane>

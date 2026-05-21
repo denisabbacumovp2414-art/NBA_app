@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Детальная карточка команды: состав, статистика сезона, история и будущие матчи. -->
+<BorderPane styleClass="mainContainer teamDetailPage"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.nba_teamsshou.controllers.TeamDetailController">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="24.0" styleClass="teamDetailHero">
+            <children>
+                <StackPane minHeight="220.0" minWidth="220.0" prefHeight="220.0" prefWidth="220.0" styleClass="detailLogoShell">
+                    <children>
+                        <ImageView fx:id="teamLogoImageView"
+                                   fitHeight="196.0"
+                                   fitWidth="196.0"
+                                   managed="false"
+                                   preserveRatio="true"
+                                   smooth="true"
+                                   visible="false"/>
+                        <StackPane fx:id="teamLogoFallbackPane"
+                                   minHeight="196.0"
+                                   minWidth="196.0"
+                                   prefHeight="196.0"
+                                   prefWidth="196.0"
+                                   styleClass="detailLogoFallback">
+                            <children>
+                                <VBox alignment="CENTER" spacing="6.0">
+                                    <children>
+                                        <Label fx:id="teamLogoInitialsLabel" text="NBA" styleClass="detailLogoInitials"/>
+                                        <Label fx:id="teamLogoNameLabel" text="TEAM" styleClass="detailLogoName"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </StackPane>
+                    </children>
+                </StackPane>
+                <VBox spacing="16.0" HBox.hgrow="ALWAYS">
+                    <children>
+                        <VBox spacing="6.0">
+                            <children>
+                                <Label fx:id="teamTitleLabel" text="-" wrapText="true" styleClass="teamDetailTitle"/>
+                                <Label fx:id="teamArenaLabel" text="-" styleClass="teamDetailMeta"/>
+                            </children>
+                        </VBox>
+                        <HBox spacing="12.0">
+                            <children>
+                                <VBox minWidth="180.0" styleClass="miniCard">
+                                    <children>
+                                        <Label text="Рекорд" styleClass="cardTitle"/>
+                                        <Label fx:id="teamRecordLabel" text="-" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                                <VBox minWidth="220.0" styleClass="miniCard">
+                                    <children>
+                                        <Label text="Средние очки" styleClass="cardTitle"/>
+                                        <Label fx:id="teamAverageLabel" text="-" styleClass="detailMetricValue"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+                <VBox alignment="TOP_RIGHT" spacing="10.0" styleClass="teamDetailActions">
+                    <children>
+                        <MenuButton fx:id="addMenuButton" maxWidth="Infinity" text="Add" styleClass="actionMenu">
+                            <items>
+                                <MenuItem text="Игрок" onAction="#handleAddPlayer"/>
+                                <MenuItem text="Матч" onAction="#handleAddMatch"/>
+                            </items>
+                        </MenuButton>
+                        <MenuButton fx:id="editMenuButton" maxWidth="Infinity" text="Edit" styleClass="actionMenu">
+                            <items>
+                                <MenuItem text="Игрок" onAction="#handleEditPlayer"/>
+                                <MenuItem text="Матч" onAction="#handleEditMatch"/>
+                            </items>
+                        </MenuButton>
+                        <MenuButton fx:id="deleteMenuButton" maxWidth="Infinity" text="Delete" styleClass="dangerActionMenu">
+                            <items>
+                                <MenuItem text="Игрок" onAction="#handleDeletePlayer"/>
+                                <MenuItem text="Матч" onAction="#handleDeleteMatch"/>
+                            </items>
+                        </MenuButton>
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="14.0" styleClass="contentPanel teamDetailTables">
+            <children>
+                <TabPane VBox.vgrow="ALWAYS">
+                    <tabs>
+                        <Tab closable="false" text="Состав">
+                            <content>
+                                <TableView fx:id="rosterTable">
+                                    <columns>
+                                        <TableColumn fx:id="rosterNameColumn" prefWidth="360.0" text="Игрок"/>
+                                        <TableColumn fx:id="rosterAgeColumn" prefWidth="120.0" text="Возраст"/>
+                                        <TableColumn fx:id="rosterPositionColumn" prefWidth="160.0" text="Позиция"/>
+                                    </columns>
+                                </TableView>
+                            </content>
+                        </Tab>
+                        <Tab closable="false" text="История игр">
+                            <content>
+                                <TableView fx:id="historyTable">
+                                    <columns>
+                                        <TableColumn fx:id="historyDateColumn" prefWidth="140.0" text="Дата"/>
+                                        <TableColumn fx:id="historyOpponentColumn" prefWidth="260.0" text="Соперник"/>
+                                        <TableColumn fx:id="historyHomeAwayColumn" prefWidth="140.0" text="Дом/Выезд"/>
+                                        <TableColumn fx:id="historyScoreColumn" prefWidth="140.0" text="Счет"/>
+                                        <TableColumn fx:id="historyResultColumn" prefWidth="140.0" text="Итог"/>
+                                    </columns>
+                                </TableView>
+                            </content>
+                        </Tab>
+                        <Tab closable="false" text="Следующие игры">
+                            <content>
+                                <TableView fx:id="upcomingTable">
+                                    <columns>
+                                        <TableColumn fx:id="upcomingDateColumn" prefWidth="140.0" text="Дата"/>
+                                        <TableColumn fx:id="upcomingOpponentColumn" prefWidth="260.0" text="Соперник"/>
+                                        <TableColumn fx:id="upcomingCourtColumn" prefWidth="240.0" text="Площадка"/>
+                                        <TableColumn fx:id="upcomingCompetitionColumn" prefWidth="260.0" text="Турнир"/>
+                                    </columns>
+                                </TableView>
+                            </content>
+                        </Tab>
+                    </tabs>
+                </TabPane>
+            </children>
+        </VBox>
+    </center>
+    <padding>
+        <Insets bottom="28.0" left="28.0" right="28.0" top="28.0"/>
+    </padding>
+</BorderPane>

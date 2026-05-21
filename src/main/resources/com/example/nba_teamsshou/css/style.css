@@ -1,0 +1,3175 @@
+/* Базовая темная тема приложения: фон, шрифт и общая визуальная база. */
+.root {
+    -fx-background-color: #101113;
+    -fx-font-family: "Segoe UI";
+}
+
+/* Боковая панель, логотип, навигационные кнопки и ссылки на соцсети. */
+.sidebar {
+    -fx-background-color: #181a1f;
+    -fx-border-color: #2a2d35;
+    -fx-border-width: 0 1 0 0;
+}
+
+.logoBox {
+    -fx-background-color: #1f232b;
+    -fx-border-color: #2d3340;
+    -fx-border-width: 0 0 1 0;
+}
+
+.logoPlaceholder {
+    -fx-background-color: transparent;
+}
+
+.heroLogoBox {
+    -fx-background-color: #f28c28;
+    -fx-background-radius: 8;
+}
+
+.logoTitle {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 22;
+    -fx-font-weight: bold;
+}
+
+.logoSub {
+    -fx-text-fill: #cfd5df;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.navBox {
+    -fx-padding: 16;
+}
+
+.navButton {
+    -fx-background-color: transparent;
+    -fx-text-fill: #b5bdc9;
+    -fx-font-size: 14;
+    -fx-alignment: center-left;
+    -fx-padding: 11 14;
+    -fx-background-radius: 6;
+}
+
+.navButton:hover {
+    -fx-background-color: #2a2f39;
+    -fx-text-fill: #ffffff;
+}
+
+.navButtonActive {
+    -fx-background-color: #f28c28;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-border-color: #ffb15c;
+    -fx-border-width: 0 0 0 4;
+}
+
+.navButtonActive:hover {
+    -fx-background-color: #f28c28;
+    -fx-text-fill: #ffffff;
+}
+
+.sidebarSpacer {
+    -fx-min-height: 12;
+}
+
+.socialLinksBox {
+    -fx-padding: 12 16 20 16;
+    -fx-border-color: #2a2d35 transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+}
+
+.socialLinksTitle {
+    -fx-text-fill: #79818d;
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+}
+
+.socialButton {
+    -fx-background-color: #20242c;
+    -fx-text-fill: #cfd5df;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+    -fx-padding: 9 12;
+    -fx-background-radius: 6;
+    -fx-border-color: #343b48;
+    -fx-border-radius: 6;
+}
+
+.socialButton:hover {
+    -fx-background-color: #2a2f39;
+    -fx-text-fill: #ffffff;
+}
+
+.socialIconsRow {
+    -fx-alignment: center-left;
+}
+
+.socialIconButton {
+    -fx-background-color: #20242c;
+    -fx-background-radius: 8;
+    -fx-border-color: #343b48;
+    -fx-border-radius: 8;
+    -fx-min-width: 44;
+    -fx-min-height: 44;
+    -fx-pref-width: 44;
+    -fx-pref-height: 44;
+    -fx-max-width: 44;
+    -fx-max-height: 44;
+    -fx-padding: 8;
+}
+
+.socialIconButton:hover {
+    -fx-background-color: #2a2f39;
+    -fx-border-color: #f28c28;
+}
+
+.socialIconStack {
+    -fx-alignment: center;
+    -fx-min-width: 26;
+    -fx-min-height: 26;
+    -fx-pref-width: 26;
+    -fx-pref-height: 26;
+}
+
+.socialIconFallback {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 11;
+    -fx-font-weight: bold;
+}
+
+.mainContainer {
+    -fx-background-color: #101113;
+    -fx-spacing: 14;
+}
+
+.headerBox {
+    -fx-alignment: center-left;
+}
+
+.pageTitle {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 26;
+    -fx-font-weight: bold;
+}
+
+/* Главная страница: hero-блок, счетчики и карточки ближайших матчей. */
+.homePage {
+    -fx-background-color: #101113;
+}
+
+.homeHero {
+    -fx-background-color: linear-gradient(to right, #111923, #0d151e);
+    -fx-background-radius: 8;
+    -fx-border-color: #252c36;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.homeHeroImage {
+    -fx-opacity: 0.34;
+}
+
+.homeHeroOverlay {
+    -fx-padding: 34 44;
+}
+
+.homeEyebrow {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+}
+
+.homeHeroTitle {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 46;
+    -fx-font-weight: bold;
+    -fx-line-spacing: 1;
+}
+
+.homeHeroSubtitle {
+    -fx-text-fill: #8f97a3;
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+}
+
+.homeStatsRail {
+    -fx-padding: 0 10 0 24;
+    -fx-border-color: transparent transparent transparent #2a313c;
+    -fx-border-width: 0 0 0 1;
+}
+
+.homeStatNumber {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 34;
+    -fx-font-weight: bold;
+}
+
+.homeStatNumberSmall {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 26;
+    -fx-font-weight: bold;
+}
+
+.homeStatLabel {
+    -fx-text-fill: #79818d;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.homeScoreCard {
+    -fx-background-color: #1c1115;
+    -fx-border-color: #7a2d32;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 24 30;
+}
+
+.homeStatusPill {
+    -fx-background-color: #351a1e;
+    -fx-border-color: #8b3034;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: #ff5757;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18;
+}
+
+.homeTeamBadge,
+.homeTeamBadgeAlt,
+.homeSmallTeamBadge,
+.homeSmallTeamBadgeAlt {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-background-radius: 8;
+}
+
+.homeTeamBadge {
+    -fx-background-color: #d61046;
+    -fx-font-size: 16;
+    -fx-min-width: 64;
+    -fx-min-height: 56;
+}
+
+.homeTeamBadgeAlt {
+    -fx-background-color: #f05e18;
+    -fx-font-size: 16;
+    -fx-min-width: 64;
+    -fx-min-height: 56;
+}
+
+.homeScoreTeamName {
+    -fx-text-fill: #d6d8dd;
+    -fx-font-size: 22;
+    -fx-font-weight: bold;
+}
+
+.homeScoreText {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 40;
+    -fx-font-weight: bold;
+}
+
+.homeMatchMeta {
+    -fx-text-fill: #77717a;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+}
+
+.homeMatchDate {
+    -fx-text-fill: #605b63;
+    -fx-font-size: 14;
+}
+
+.homeSectionHeader {
+    -fx-padding: 10 0 0 0;
+}
+
+.homeAllGamesLabel {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+    -fx-cursor: hand;
+}
+
+.homeUpcomingCard {
+    -fx-background-color: #1a1b21;
+    -fx-border-color: #2b2f3a;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 28;
+    -fx-min-height: 210;
+}
+
+.homeUpcomingDate {
+    -fx-text-fill: #767b84;
+    -fx-font-size: 17;
+    -fx-font-weight: bold;
+}
+
+.homeSmallTeamBadge,
+.homeSmallTeamBadgeAlt {
+    -fx-font-size: 13;
+    -fx-min-width: 56;
+    -fx-min-height: 52;
+}
+
+.homeSmallTeamBadge {
+    -fx-background-color: #0f7cc2;
+}
+
+.homeSmallTeamBadgeAlt {
+    -fx-background-color: #126ba0;
+}
+
+.homeUpcomingTeam {
+    -fx-text-fill: #b7bac1;
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+}
+
+.homeVsLabel {
+    -fx-text-fill: #696f79;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+}
+
+.homeUpcomingTime {
+    -fx-background-color: #33221d;
+    -fx-background-radius: 8;
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-padding: 9 14;
+}
+
+/* Общие элементы страниц: заголовки секций, поиск, панели каталогов и кнопки действий. */
+.sectionTitle {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 17;
+    -fx-font-weight: bold;
+}
+
+.mutedText {
+    -fx-text-fill: #9aa3af;
+    -fx-font-size: 13;
+}
+
+.searchField {
+    -fx-background-color: #20242c;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #8e98a6;
+    -fx-background-radius: 6;
+    -fx-border-color: #343b48;
+    -fx-border-radius: 6;
+    -fx-padding: 9 12;
+}
+
+.teamsDirectoryPage {
+    -fx-background-color: #101113;
+}
+
+.playersDirectoryPage {
+    -fx-background-color: #101113;
+}
+
+.gamesDirectoryPage {
+    -fx-background-color: #101113;
+}
+
+.awardsDirectoryPage {
+    -fx-background-color: #101113;
+}
+
+.teamsDirectoryHeader {
+    -fx-padding: 0 0 22 0;
+}
+
+.playersDirectoryHeader {
+    -fx-padding: 0 0 22 0;
+}
+
+.gamesDirectoryHeader {
+    -fx-padding: 0 0 18 0;
+}
+
+.awardsDirectoryHeader {
+    -fx-padding: 0 0 18 0;
+}
+
+.statsHeader {
+    -fx-padding: 0 0 16 0;
+}
+
+.statsModeBar {
+    -fx-alignment: center-left;
+}
+
+.reportExportBar {
+    -fx-alignment: center-left;
+}
+
+.statsModeButton {
+    -fx-background-color: #20242c;
+    -fx-text-fill: #cfd5df;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-border-color: #343b48;
+    -fx-border-radius: 6;
+    -fx-padding: 10 16;
+}
+
+.statsModeButton:hover {
+    -fx-background-color: #2a2f39;
+    -fx-text-fill: #ffffff;
+}
+
+.statsModeButtonActive {
+    -fx-background-color: #f28c28;
+    -fx-border-color: #f28c28;
+    -fx-text-fill: #ffffff;
+}
+
+.statsPanel {
+    -fx-padding: 14;
+}
+
+.statsSummaryValue {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 17;
+    -fx-font-weight: bold;
+}
+
+.statsSummaryGrid {
+    -fx-alignment: top-left;
+}
+
+.compactSummaryCard {
+    -fx-padding: 9 11;
+    -fx-min-height: 72;
+    -fx-pref-height: 72;
+}
+
+.compactSummaryCard .cardTitle {
+    -fx-font-size: 11;
+}
+
+.compactSummaryCard .statsSummaryValue {
+    -fx-font-size: 14;
+    -fx-line-spacing: 1;
+}
+
+.statsSearchField {
+    -fx-pref-height: 40;
+}
+
+.teamsSearchField {
+    -fx-pref-height: 46;
+    -fx-font-size: 15;
+}
+
+.playersSearchField {
+    -fx-pref-height: 46;
+    -fx-font-size: 15;
+}
+
+.addPlayerButton {
+    -fx-background-color: #256d85;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-min-width: 168;
+    -fx-pref-height: 46;
+    -fx-padding: 0 18;
+}
+
+.addPlayerButton:hover {
+    -fx-background-color: #2d809c;
+}
+
+.teamsDirectoryPanel {
+    -fx-spacing: 14;
+}
+
+.playersDirectoryPanel {
+    -fx-spacing: 14;
+}
+
+.directoryContent {
+    -fx-alignment: top-left;
+}
+
+.kobePhotoPane {
+    -fx-alignment: center;
+    -fx-padding: 0 8 0 10;
+    -fx-min-height: 620;
+}
+
+.kobePhotoImage {
+    -fx-smooth: true;
+}
+
+.gamesDirectoryPanel {
+    -fx-spacing: 10;
+}
+
+.awardsDirectoryPanel {
+    -fx-spacing: 10;
+}
+
+.combo {
+    -fx-background-color: #20242c;
+    -fx-background-radius: 6;
+    -fx-border-color: #343b48;
+    -fx-border-radius: 6;
+}
+
+.combo .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #20242c;
+    -fx-border-color: #343b48;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #20242c;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 8 12;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: #256d85;
+    -fx-text-fill: #ffffff;
+}
+
+.contentPanel,
+.infoPanel,
+.summaryCard,
+.miniCard {
+    -fx-background-color: #1a1d23;
+    -fx-border-color: #2f3540;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.contentPanel {
+    -fx-padding: 14;
+}
+
+.summaryCard {
+    -fx-padding: 16;
+    -fx-min-width: 170;
+    -fx-min-height: 110;
+}
+
+.miniCard,
+.infoPanel {
+    -fx-padding: 12;
+}
+
+.cardTitle {
+    -fx-text-fill: #9aa3af;
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+}
+
+.cardNumber {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 32;
+    -fx-font-weight: bold;
+}
+
+.infoValue {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+/* Медиа-блоки команд, игроков и наград: логотипы, фото, трофеи и fallback-состояния. */
+.teamHeader {
+    -fx-padding: 2 0 2 0;
+}
+
+.teamLogoBox {
+    -fx-background-color: #20242c;
+    -fx-background-radius: 8;
+    -fx-border-color: #f28c28;
+    -fx-border-radius: 8;
+    -fx-border-width: 2;
+}
+
+.teamLogoInitials {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 24;
+    -fx-font-weight: bold;
+}
+
+.teamLogoName {
+    -fx-text-fill: #cfd5df;
+    -fx-font-size: 10;
+    -fx-font-weight: bold;
+}
+
+.teamListLogoFrame {
+    -fx-alignment: center;
+}
+
+.teamListLogoImage {
+    -fx-smooth: true;
+}
+
+.playerListPhotoFrame {
+    -fx-alignment: center;
+}
+
+.awardListTrophyFrame {
+    -fx-alignment: center;
+}
+
+.playerListPhotoImage {
+    -fx-smooth: true;
+}
+
+.awardListTrophyImage {
+    -fx-smooth: true;
+}
+
+.teamListLogoFallback {
+    -fx-min-width: 56;
+    -fx-min-height: 56;
+    -fx-pref-width: 56;
+    -fx-pref-height: 56;
+    -fx-max-width: 56;
+    -fx-max-height: 56;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+}
+
+.playerListPhotoFallback {
+    -fx-min-width: 56;
+    -fx-min-height: 56;
+    -fx-pref-width: 56;
+    -fx-pref-height: 56;
+    -fx-max-width: 56;
+    -fx-max-height: 56;
+    -fx-background-color: #28303a;
+    -fx-background-radius: 14;
+    -fx-border-color: #5a6472;
+    -fx-border-radius: 14;
+    -fx-border-width: 2;
+}
+
+.awardListTrophyFallback {
+    -fx-min-width: 56;
+    -fx-min-height: 56;
+    -fx-pref-width: 56;
+    -fx-pref-height: 56;
+    -fx-max-width: 56;
+    -fx-max-height: 56;
+    -fx-background-color: #241b12;
+    -fx-background-radius: 14;
+    -fx-border-color: #f28c28;
+    -fx-border-radius: 14;
+    -fx-border-width: 2;
+}
+
+.teamListLogoInitials {
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.playerListPhotoInitials {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.awardListTrophyInitials {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.teamListLogoName {
+    -fx-font-size: 7;
+    -fx-font-weight: bold;
+}
+
+.playerListPhotoMeta {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 7;
+    -fx-font-weight: bold;
+}
+
+.awardListTrophyMeta {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 7;
+    -fx-font-weight: bold;
+}
+
+.clickableTeamLogo {
+    -fx-cursor: hand;
+}
+
+.clickableTeamLogo:hover .teamListLogoFallback {
+    -fx-border-width: 3;
+}
+
+.teamActions {
+    -fx-min-width: 210;
+}
+
+.teamDetailPage {
+    -fx-background-color: #101113;
+}
+
+.playerDetailPage {
+    -fx-background-color: #101113;
+}
+
+.gameDetailPage {
+    -fx-background-color: #101113;
+}
+
+.awardDetailPage {
+    -fx-background-color: #101113;
+}
+
+.teamDetailHero {
+    -fx-padding: 18;
+    -fx-background-color: #1a1d23;
+    -fx-background-radius: 8;
+    -fx-border-color: #2f3540;
+    -fx-border-radius: 8;
+}
+
+.playerDetailHero {
+    -fx-padding: 18;
+    -fx-background-color: #1a1d23;
+    -fx-background-radius: 8;
+    -fx-border-color: #2f3540;
+    -fx-border-radius: 8;
+}
+
+.gameDetailHero {
+    -fx-padding: 18;
+    -fx-background-color: #1a1d23;
+    -fx-background-radius: 8;
+    -fx-border-color: #2f3540;
+    -fx-border-radius: 8;
+}
+
+.awardDetailHero {
+    -fx-padding: 18;
+    -fx-background-color: #1a1d23;
+    -fx-background-radius: 8;
+    -fx-border-color: #2f3540;
+    -fx-border-radius: 8;
+}
+
+.awardDetailLayout {
+    -fx-background-color: transparent;
+}
+
+.awardTrophyColumn {
+    -fx-alignment: top-center;
+}
+
+.awardDetailBody {
+    -fx-alignment: top-left;
+}
+
+.awardMetricRow {
+    -fx-alignment: center-left;
+}
+
+.awardMetricCard {
+    -fx-min-height: 76;
+    -fx-pref-height: 76;
+}
+
+.awardRecipientPanel {
+    -fx-min-height: 96;
+}
+
+.detailLogoShell {
+    -fx-background-color: #15181d;
+    -fx-background-radius: 8;
+    -fx-border-color: #303744;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.detailPhotoShell {
+    -fx-background-color: #15181d;
+    -fx-background-radius: 8;
+    -fx-border-color: #303744;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.detailTrophyShell {
+    -fx-background-color: #15181d;
+    -fx-background-radius: 8;
+    -fx-border-color: #303744;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.detailLogoFallback {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 3;
+}
+
+.detailPhotoFallback {
+    -fx-background-color: #28303a;
+    -fx-background-radius: 8;
+    -fx-border-color: #5a6472;
+    -fx-border-radius: 8;
+    -fx-border-width: 3;
+}
+
+.detailTrophyFallback {
+    -fx-background-color: #241b12;
+    -fx-background-radius: 8;
+    -fx-border-color: #f28c28;
+    -fx-border-radius: 8;
+    -fx-border-width: 3;
+}
+
+.detailLogoInitials {
+    -fx-font-size: 42;
+    -fx-font-weight: bold;
+}
+
+.detailPhotoInitials {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 42;
+    -fx-font-weight: bold;
+}
+
+.detailTrophyInitials {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 44;
+    -fx-font-weight: bold;
+}
+
+.detailLogoName {
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+}
+
+.detailPhotoMeta {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+}
+
+.detailTrophyName {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+}
+
+.teamDetailTitle {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 36;
+    -fx-font-weight: bold;
+}
+
+.playerDetailTitle {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 36;
+    -fx-font-weight: bold;
+}
+
+.awardDetailTitle {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 34;
+    -fx-font-weight: bold;
+}
+
+.teamDetailMeta {
+    -fx-text-fill: #aab2bd;
+    -fx-font-size: 16;
+}
+
+.playerDetailMeta {
+    -fx-text-fill: #aab2bd;
+    -fx-font-size: 16;
+}
+
+.awardDetailMeta {
+    -fx-text-fill: #aab2bd;
+    -fx-font-size: 16;
+}
+
+.gameDetailTeamName {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 24;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.gameDetailVs {
+    -fx-text-fill: #9aa3af;
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+}
+
+.gameDetailScore {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 40;
+    -fx-font-weight: bold;
+}
+
+.gameDetailStatus {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+}
+
+.detailMetricValue {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+}
+
+.teamDetailActions {
+    -fx-min-width: 150;
+    -fx-pref-width: 150;
+}
+
+.playerDetailActions {
+    -fx-min-width: 170;
+    -fx-pref-width: 170;
+}
+
+.playerDetailActions .menu-button {
+    -fx-pref-height: 44;
+}
+
+.teamDetailActions .menu-button {
+    -fx-pref-height: 44;
+}
+
+.teamDetailTables {
+    -fx-padding: 16;
+}
+
+.playerDetailTables {
+    -fx-padding: 16;
+}
+
+.gameDetailTables {
+    -fx-padding: 16;
+}
+
+.awardDetailContent {
+    -fx-padding: 16;
+}
+
+.awardTextPanel {
+    -fx-min-height: 112;
+}
+
+.awardDetailText {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 15;
+    -fx-font-weight: normal;
+    -fx-line-spacing: 3;
+}
+
+.awardQuotePanel {
+    -fx-background-color: #171b22;
+}
+
+.gamePreviewPanel {
+    -fx-background-color: #1a1d23;
+    -fx-border-color: #2f3540;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 16;
+    -fx-min-width: 310;
+    -fx-pref-width: 360;
+    -fx-max-width: 430;
+}
+
+.gamePreviewTeams {
+    -fx-padding: 12;
+    -fx-background-color: #15181d;
+    -fx-background-radius: 8;
+    -fx-border-color: #303744;
+    -fx-border-radius: 8;
+}
+
+.gamePreviewTeamName {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.gamePreviewVs {
+    -fx-text-fill: #9aa3af;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.gamePreviewScore {
+    -fx-text-fill: #f28c28;
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+}
+
+.gameInsightPanel {
+    -fx-min-height: 118;
+}
+
+.gameInsightText {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+    -fx-line-spacing: 2;
+}
+
+.actionMenu,
+.dangerActionMenu {
+    -fx-background-radius: 6;
+    -fx-padding: 0;
+}
+
+.actionMenu {
+    -fx-background-color: #256d85;
+}
+
+.dangerActionMenu {
+    -fx-background-color: #8b2f35;
+}
+
+.actionMenu:hover {
+    -fx-background-color: #2d809c;
+}
+
+.dangerActionMenu:hover {
+    -fx-background-color: #a63a42;
+}
+
+.actionMenu .label,
+.dangerActionMenu .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.context-menu {
+    -fx-background-color: #20242c;
+    -fx-border-color: #343b48;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+}
+
+.menu-item .label {
+    -fx-text-fill: #dfe5ee;
+}
+
+.menu-item:focused {
+    -fx-background-color: #256d85;
+}
+
+.split-pane {
+    -fx-background-color: transparent;
+}
+
+.split-pane-divider {
+    -fx-background-color: #2f3540;
+    -fx-padding: 0 1 0 1;
+}
+
+.tab-pane {
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #101113;
+}
+
+.tab {
+    -fx-background-color: #20242c;
+    -fx-background-radius: 6 6 0 0;
+}
+
+.tab:selected {
+    -fx-background-color: #f28c28;
+}
+
+.tab .tab-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+/* Единый стиль таблиц JavaFX и их специализированные варианты для каталогов. */
+.table-view {
+    -fx-background-color: #15181d;
+    -fx-border-color: #303744;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.statsDataTable .table-cell {
+    -fx-padding: 7 10;
+}
+
+.statsDataTable .column-header {
+    -fx-pref-height: 31;
+}
+
+.teamsDirectoryTable {
+    -fx-background-color: #15181d;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+}
+
+.playersDirectoryTable {
+    -fx-background-color: #15181d;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+}
+
+.gamesDirectoryTable {
+    -fx-background-color: #15181d;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+}
+
+.awardsDirectoryTable {
+    -fx-background-color: #15181d;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+}
+
+.teamsDirectoryTable .column-header-background {
+    -fx-background-color: #232833;
+}
+
+.playersDirectoryTable .column-header-background {
+    -fx-background-color: #232833;
+}
+
+.gamesDirectoryTable .column-header-background {
+    -fx-background-color: #232833;
+}
+
+.awardsDirectoryTable .column-header-background {
+    -fx-background-color: #232833;
+}
+
+.teamsDirectoryTable .column-header {
+    -fx-pref-height: 54;
+}
+
+.playersDirectoryTable .column-header {
+    -fx-pref-height: 54;
+}
+
+.gamesDirectoryTable .column-header {
+    -fx-pref-height: 34;
+}
+
+.awardsDirectoryTable .column-header {
+    -fx-pref-height: 42;
+}
+
+.teamsDirectoryTable .table-row-cell {
+    -fx-background-color: #15181d;
+    -fx-border-color: transparent transparent #242a34 transparent;
+}
+
+.playersDirectoryTable .table-row-cell {
+    -fx-background-color: #15181d;
+    -fx-border-color: transparent transparent #242a34 transparent;
+}
+
+.gamesDirectoryTable .table-row-cell {
+    -fx-background-color: #15181d;
+    -fx-border-color: transparent transparent #242a34 transparent;
+}
+
+.awardsDirectoryTable .table-row-cell {
+    -fx-background-color: #15181d;
+    -fx-border-color: transparent transparent #242a34 transparent;
+}
+
+.teamsDirectoryTable .table-row-cell:odd {
+    -fx-background-color: #15181d;
+}
+
+.playersDirectoryTable .table-row-cell:odd {
+    -fx-background-color: #15181d;
+}
+
+.gamesDirectoryTable .table-row-cell:odd {
+    -fx-background-color: #191d24;
+}
+
+.awardsDirectoryTable .table-row-cell:odd {
+    -fx-background-color: #191d24;
+}
+
+.teamsDirectoryTable .table-row-cell:selected {
+    -fx-background-color: #20385a;
+}
+
+.playersDirectoryTable .table-row-cell:selected {
+    -fx-background-color: #20385a;
+}
+
+.gamesDirectoryTable .table-row-cell:selected {
+    -fx-background-color: #20385a;
+}
+
+.awardsDirectoryTable .table-row-cell:selected {
+    -fx-background-color: #20385a;
+}
+
+.teamsDirectoryTable .clickableTeamRow {
+    -fx-cursor: hand;
+}
+
+.playersDirectoryTable .clickablePlayerRow {
+    -fx-cursor: hand;
+}
+
+.gamesDirectoryTable .clickableGameRow {
+    -fx-cursor: hand;
+}
+
+.awardsDirectoryTable .clickableAwardRow {
+    -fx-cursor: hand;
+}
+
+.teamsDirectoryTable .clickableTeamRow:hover {
+    -fx-background-color: #1d304b;
+}
+
+.playersDirectoryTable .clickablePlayerRow:hover {
+    -fx-background-color: #1d304b;
+}
+
+.gamesDirectoryTable .clickableGameRow:hover {
+    -fx-background-color: #1d304b;
+}
+
+.awardsDirectoryTable .clickableAwardRow:hover {
+    -fx-background-color: #1d304b;
+}
+
+.teamsDirectoryTable .table-cell {
+    -fx-padding: 14 12;
+    -fx-font-size: 16;
+    -fx-alignment: center-left;
+}
+
+.playersDirectoryTable .table-cell {
+    -fx-padding: 14 12;
+    -fx-font-size: 16;
+    -fx-alignment: center-left;
+}
+
+.gamesDirectoryTable .table-cell {
+    -fx-padding: 8 10;
+    -fx-font-size: 13;
+    -fx-alignment: center-left;
+}
+
+.awardsDirectoryTable .table-cell {
+    -fx-padding: 8 10;
+    -fx-font-size: 14;
+    -fx-alignment: center-left;
+}
+
+.teamsDirectoryTable .column-header .label {
+    -fx-font-size: 15;
+}
+
+.playersDirectoryTable .column-header .label {
+    -fx-font-size: 15;
+}
+
+.gamesDirectoryTable .column-header .label {
+    -fx-font-size: 13;
+}
+
+.awardsDirectoryTable .column-header .label {
+    -fx-font-size: 14;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #232833;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: #303744;
+}
+
+.table-view .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #15181d;
+    -fx-border-color: transparent transparent #242a34 transparent;
+    -fx-text-fill: #ffffff;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #191d24;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #256d85;
+}
+
+.table-cell {
+    -fx-text-fill: #dfe5ee;
+    -fx-padding: 8;
+}
+
+.button {
+    -fx-cursor: hand;
+}
+
+/* Lakers/NBA theme refresh */
+.root,
+.mainContainer,
+.homePage,
+.teamsDirectoryPage,
+.playersDirectoryPage,
+.gamesDirectoryPage,
+.awardsDirectoryPage,
+.teamDetailPage,
+.playerDetailPage,
+.gameDetailPage,
+.awardDetailPage,
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #0F1117;
+}
+
+.sidebar {
+    -fx-background-color: #171B22;
+    -fx-border-color: #303846;
+}
+
+.logoBox {
+    -fx-background-color: #1E2430;
+    -fx-border-color: #303846;
+}
+
+.heroLogoBox,
+.navButtonActive,
+.navButtonActive:hover,
+.statsModeButtonActive,
+.tab:selected {
+    -fx-background-color: #FDB927;
+    -fx-border-color: #FDB927;
+    -fx-text-fill: #0F1117;
+}
+
+.navButtonActive,
+.navButtonActive:hover {
+    -fx-border-color: #552583;
+}
+
+.navButton,
+.socialButton,
+.statsModeButton {
+    -fx-text-fill: #C9D1DC;
+}
+
+.navButton:hover,
+.socialButton:hover,
+.socialIconButton:hover,
+.statsModeButton:hover {
+    -fx-background-color: #252C3A;
+    -fx-text-fill: #FFFFFF;
+}
+
+.socialLinksBox {
+    -fx-border-color: #303846 transparent transparent transparent;
+}
+
+.socialLinksTitle,
+.homeStatLabel,
+.mutedText,
+.cardTitle,
+.gameDetailVs,
+.gamePreviewVs {
+    -fx-text-fill: #AAB2BD;
+}
+
+.socialButton,
+.socialIconButton,
+.searchField,
+.statsModeButton,
+.combo,
+.combo-box-popup .list-view,
+.combo-box-popup .list-cell,
+.context-menu,
+.tab {
+    -fx-background-color: #1E2430;
+    -fx-border-color: #303846;
+}
+
+.socialIconButton:hover,
+.searchField:focused,
+.combo:hover,
+.statsModeButton:hover {
+    -fx-border-color: #FDB927;
+}
+
+.homeHero {
+    -fx-background-color: linear-gradient(to right, #171B22, #101827);
+    -fx-border-color: #303846;
+}
+
+.homeEyebrow,
+.homeStatNumber,
+.homeStatNumberSmall,
+.homeAllGamesLabel,
+.homeUpcomingTime,
+.statsSummaryValue,
+.cardNumber,
+.playerListPhotoMeta,
+.awardListTrophyMeta,
+.detailPhotoMeta,
+.detailTrophyName,
+.gameDetailStatus,
+.gamePreviewScore {
+    -fx-text-fill: #FDB927;
+}
+
+.homeStatsRail,
+.split-pane-divider {
+    -fx-border-color: transparent transparent transparent #303846;
+}
+
+.split-pane-divider {
+    -fx-background-color: #303846;
+}
+
+.homeScoreCard {
+    -fx-background-color: #1A1218;
+    -fx-border-color: #8A1C2B;
+}
+
+.homeStatusPill {
+    -fx-background-color: #2A1218;
+    -fx-border-color: #8A1C2B;
+    -fx-text-fill: #FF6B6B;
+}
+
+.homeTeamBadge {
+    -fx-background-color: #C8102E;
+}
+
+.homeTeamBadgeAlt {
+    -fx-background-color: #552583;
+}
+
+.homeSmallTeamBadge {
+    -fx-background-color: #17408B;
+}
+
+.homeSmallTeamBadgeAlt {
+    -fx-background-color: #552583;
+}
+
+.homeScoreTeamName,
+.homeUpcomingTeam,
+.table-cell,
+.menu-item .label {
+    -fx-text-fill: #E7ECF3;
+}
+
+.homeMatchMeta,
+.homeMatchDate,
+.homeVsLabel,
+.homeUpcomingDate {
+    -fx-text-fill: #7E8795;
+}
+
+.homeUpcomingCard,
+.contentPanel,
+.infoPanel,
+.summaryCard,
+.miniCard,
+.teamDetailHero,
+.playerDetailHero,
+.gameDetailHero,
+.awardDetailHero,
+.gamePreviewPanel {
+    -fx-background-color: #171B22;
+    -fx-border-color: #303846;
+}
+
+.gamePreviewTeams,
+.detailLogoShell,
+.detailPhotoShell,
+.detailTrophyShell,
+.awardQuotePanel {
+    -fx-background-color: #121722;
+    -fx-border-color: #303846;
+}
+
+.addPlayerButton,
+.actionMenu {
+    -fx-background-color: #17408B;
+}
+
+.addPlayerButton:hover,
+.actionMenu:hover {
+    -fx-background-color: #1F5BB8;
+}
+
+.dangerActionMenu {
+    -fx-background-color: #8A1C2B;
+}
+
+.dangerActionMenu:hover {
+    -fx-background-color: #C8102E;
+}
+
+.teamLogoBox,
+.awardListTrophyFallback,
+.detailTrophyFallback {
+    -fx-border-color: #FDB927;
+}
+
+.playerListPhotoFallback,
+.detailPhotoFallback {
+    -fx-background-color: #252C3A;
+    -fx-border-color: #546173;
+}
+
+.teamsDirectoryTable,
+.playersDirectoryTable,
+.gamesDirectoryTable,
+.awardsDirectoryTable,
+.table-view {
+    -fx-background-color: #121722;
+    -fx-border-color: #303846;
+}
+
+.teamsDirectoryTable .column-header-background,
+.playersDirectoryTable .column-header-background,
+.gamesDirectoryTable .column-header-background,
+.awardsDirectoryTable .column-header-background,
+.table-view .column-header-background {
+    -fx-background-color: #1E2430;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-border-color: #303846;
+}
+
+.teamsDirectoryTable .table-row-cell,
+.playersDirectoryTable .table-row-cell,
+.gamesDirectoryTable .table-row-cell,
+.awardsDirectoryTable .table-row-cell,
+.table-row-cell {
+    -fx-background-color: #121722;
+    -fx-border-color: transparent transparent #263040 transparent;
+}
+
+.teamsDirectoryTable .table-row-cell:odd,
+.playersDirectoryTable .table-row-cell:odd,
+.gamesDirectoryTable .table-row-cell:odd,
+.awardsDirectoryTable .table-row-cell:odd,
+.table-row-cell:odd {
+    -fx-background-color: #171B22;
+}
+
+.teamsDirectoryTable .table-row-cell:selected,
+.playersDirectoryTable .table-row-cell:selected,
+.gamesDirectoryTable .table-row-cell:selected,
+.awardsDirectoryTable .table-row-cell:selected,
+.table-row-cell:selected {
+    -fx-background-color: #243E73;
+}
+
+.teamsDirectoryTable .clickableTeamRow:hover,
+.playersDirectoryTable .clickablePlayerRow:hover,
+.gamesDirectoryTable .clickableGameRow:hover,
+.awardsDirectoryTable .clickableAwardRow:hover,
+.menu-item:focused,
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: #1F365F;
+}
+
+.tab:selected .tab-label {
+    -fx-text-fill: #0F1117;
+}
+
+.tab .tab-label,
+.table-view .label,
+.actionMenu .label,
+.dangerActionMenu .label {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Black / yellow / purple table pass */
+.root,
+.mainContainer,
+.homePage,
+.teamsDirectoryPage,
+.playersDirectoryPage,
+.gamesDirectoryPage,
+.awardsDirectoryPage,
+.teamDetailPage,
+.playerDetailPage,
+.gameDetailPage,
+.awardDetailPage,
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #08080B;
+}
+
+.sidebar,
+.logoBox,
+.contentPanel,
+.infoPanel,
+.summaryCard,
+.miniCard,
+.teamDetailHero,
+.playerDetailHero,
+.gameDetailHero,
+.awardDetailHero,
+.gamePreviewPanel,
+.homeUpcomingCard {
+    -fx-background-color: #0F0D14;
+    -fx-border-color: #2D1B45;
+}
+
+.searchField,
+.statsModeButton,
+.combo,
+.combo-box-popup .list-view,
+.combo-box-popup .list-cell,
+.context-menu,
+.socialButton,
+.socialIconButton,
+.tab {
+    -fx-background-color: #141018;
+    -fx-border-color: #3A2457;
+}
+
+.table-view,
+.teamsDirectoryTable,
+.playersDirectoryTable,
+.gamesDirectoryTable,
+.awardsDirectoryTable {
+    -fx-background-color: #050506;
+    -fx-border-color: #FDB927;
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.table-view .column-header-background,
+.teamsDirectoryTable .column-header-background,
+.playersDirectoryTable .column-header-background,
+.gamesDirectoryTable .column-header-background,
+.awardsDirectoryTable .column-header-background {
+    -fx-background-color: #552583;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: #FDB927 #3A2457 #FDB927 #3A2457;
+}
+
+.table-view .column-header .label,
+.teamsDirectoryTable .column-header .label,
+.playersDirectoryTable .column-header .label,
+.gamesDirectoryTable .column-header .label,
+.awardsDirectoryTable .column-header .label {
+    -fx-text-fill: #FDB927;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell,
+.teamsDirectoryTable .table-row-cell,
+.playersDirectoryTable .table-row-cell,
+.gamesDirectoryTable .table-row-cell,
+.awardsDirectoryTable .table-row-cell {
+    -fx-background-color: #050506;
+    -fx-border-color: transparent transparent #1D1528 transparent;
+}
+
+.table-row-cell:odd,
+.teamsDirectoryTable .table-row-cell:odd,
+.playersDirectoryTable .table-row-cell:odd,
+.gamesDirectoryTable .table-row-cell:odd,
+.awardsDirectoryTable .table-row-cell:odd {
+    -fx-background-color: #0B0910;
+}
+
+.table-row-cell:selected,
+.teamsDirectoryTable .table-row-cell:selected,
+.playersDirectoryTable .table-row-cell:selected,
+.gamesDirectoryTable .table-row-cell:selected,
+.awardsDirectoryTable .table-row-cell:selected {
+    -fx-background-color: #3A1B5C;
+    -fx-border-color: transparent transparent #FDB927 transparent;
+}
+
+.teamsDirectoryTable .clickableTeamRow:hover,
+.playersDirectoryTable .clickablePlayerRow:hover,
+.gamesDirectoryTable .clickableGameRow:hover,
+.awardsDirectoryTable .clickableAwardRow:hover,
+.table-row-cell:hover,
+.menu-item:focused,
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: #241034;
+}
+
+.table-cell,
+.table-view .table-cell {
+    -fx-text-fill: #F5F1E8;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #FFFFFF;
+}
+
+.navButtonActive,
+.navButtonActive:hover,
+.statsModeButtonActive,
+.tab:selected,
+.addPlayerButton,
+.actionMenu {
+    -fx-background-color: #FDB927;
+    -fx-border-color: #FDB927;
+    -fx-text-fill: #090909;
+}
+
+.navButtonActive .label,
+.statsModeButtonActive .label,
+.tab:selected .tab-label,
+.addPlayerButton .label,
+.actionMenu .label {
+    -fx-text-fill: #090909;
+}
+
+.navButton:hover,
+.socialButton:hover,
+.socialIconButton:hover,
+.statsModeButton:hover {
+    -fx-background-color: #241034;
+    -fx-border-color: #FDB927;
+}
+
+/* Teacher feedback pass */
+.searchField {
+    -fx-background-color: #D9DEE6;
+    -fx-text-fill: #111318;
+    -fx-prompt-text-fill: #68717F;
+    -fx-background-radius: 6;
+    -fx-border-color: #AEB7C4;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-padding: 9 12;
+}
+
+.searchField:focused {
+    -fx-background-color: #E3E7ED;
+    -fx-border-color: #FDB927;
+    -fx-effect: dropshadow(gaussian, rgba(253, 185, 39, 0.22), 10, 0.15, 0, 0);
+}
+
+/* Стили модальных диалогов добавления/редактирования записей. */
+.appDialog {
+    -fx-background-color: #10131A;
+    -fx-border-color: #FDB927;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.appDialog > .header-panel {
+    -fx-background-color: #181D27;
+    -fx-border-color: transparent transparent #2E3645 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.appDialog > .header-panel .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 17;
+    -fx-font-weight: bold;
+}
+
+.appDialog > .content,
+.appDialog .content.label,
+.appDialog .label {
+    -fx-text-fill: #E7ECF3;
+}
+
+.appDialog .grid-pane {
+    -fx-background-color: transparent;
+}
+
+.appDialog .text-field,
+.appDialog .text-area,
+.appDialog .combo-box,
+.appDialog .combo-box-base,
+.appDialog .date-picker,
+.appDialog .spinner {
+    -fx-background-color: #E3E7ED;
+    -fx-text-fill: #111318;
+    -fx-prompt-text-fill: #68717F;
+    -fx-background-radius: 6;
+    -fx-border-color: #AEB7C4;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+}
+
+.appDialog .text-field:focused,
+.appDialog .text-area:focused,
+.appDialog .combo-box:focused,
+.appDialog .combo-box-base:focused,
+.appDialog .date-picker:focused,
+.appDialog .spinner:focused {
+    -fx-background-color: #F0F3F7;
+    -fx-border-color: #FDB927;
+}
+
+.appDialog .text-area .content {
+    -fx-background-color: #E3E7ED;
+}
+
+.appDialog .text-area:focused .content {
+    -fx-background-color: #F0F3F7;
+}
+
+.appDialog .combo-box .list-cell,
+.appDialog .date-picker .text-field,
+.appDialog .spinner .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #111318;
+}
+
+.appDialog .text-input:disabled,
+.appDialog .combo-box-base:disabled,
+.appDialog .date-picker:disabled,
+.appDialog .spinner:disabled {
+    -fx-opacity: 0.72;
+}
+
+.appDialog .text-input:disabled {
+    -fx-background-color: #CDD4DE;
+    -fx-text-fill: #4E5661;
+}
+
+.appDialog .date-picker .arrow-button,
+.appDialog .spinner .increment-arrow-button,
+.appDialog .spinner .decrement-arrow-button {
+    -fx-background-color: #D2D8E1;
+    -fx-border-color: #AEB7C4;
+}
+
+.appDialog .button-bar .button {
+    -fx-background-color: #FDB927;
+    -fx-text-fill: #090909;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-border-color: #FDB927;
+    -fx-border-radius: 6;
+    -fx-padding: 8 16;
+}
+
+.appDialog .button-bar .button:hover {
+    -fx-background-color: #FFD66B;
+    -fx-border-color: #FFD66B;
+}
+
+.appDialog .button-bar .button:cancel {
+    -fx-background-color: #242A35;
+    -fx-text-fill: #E7ECF3;
+    -fx-border-color: #455061;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #F0F3F7;
+    -fx-border-color: #AEB7C4;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #F0F3F7;
+    -fx-text-fill: #111318;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: #FDB927;
+    -fx-text-fill: #090909;
+}
+
+.date-picker-popup {
+    -fx-background-color: #F0F3F7;
+    -fx-border-color: #AEB7C4;
+}
+
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #181D27;
+}
+
+.date-picker-popup .month-year-pane .label {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Softer gray controls across the app */
+.text-field,
+.text-area,
+.combo-box,
+.combo-box-base,
+.date-picker,
+.spinner,
+.searchField {
+    -fx-background-color: #B8C0CC;
+    -fx-text-fill: #111318;
+    -fx-prompt-text-fill: #5F6875;
+    -fx-background-radius: 6;
+    -fx-border-color: #8792A1;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+}
+
+.text-field:focused,
+.text-area:focused,
+.combo-box:focused,
+.combo-box-base:focused,
+.date-picker:focused,
+.spinner:focused,
+.searchField:focused {
+    -fx-background-color: #C4CBD5;
+    -fx-border-color: #FDB927;
+    -fx-effect: dropshadow(gaussian, rgba(253, 185, 39, 0.18), 8, 0.12, 0, 0);
+}
+
+.text-area .content {
+    -fx-background-color: #B8C0CC;
+}
+
+.text-area:focused .content {
+    -fx-background-color: #C4CBD5;
+}
+
+.combo-box .list-cell,
+.combo-box-base .text-input,
+.date-picker .text-field,
+.spinner .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #111318;
+}
+
+.combo-box .arrow,
+.date-picker .arrow,
+.spinner .increment-arrow,
+.spinner .decrement-arrow {
+    -fx-background-color: #111318;
+}
+
+.date-picker .arrow-button,
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+    -fx-background-color: #A9B2BF;
+    -fx-border-color: #8792A1;
+}
+
+.text-input:disabled,
+.combo-box-base:disabled,
+.date-picker:disabled,
+.spinner:disabled {
+    -fx-opacity: 0.78;
+}
+
+.text-input:disabled {
+    -fx-background-color: #9CA6B4;
+    -fx-text-fill: #3F4752;
+}
+
+.combo-box-popup .list-view,
+.context-menu {
+    -fx-background-color: #B8C0CC;
+    -fx-border-color: #8792A1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 4;
+}
+
+.combo-box-popup .list-cell,
+.menu-item {
+    -fx-background-color: transparent;
+    -fx-padding: 8 12;
+}
+
+.combo-box-popup .list-cell,
+.menu-item .label {
+    -fx-text-fill: #111318;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected,
+.menu-item:focused {
+    -fx-background-color: #FDB927;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected,
+.menu-item:focused .label {
+    -fx-text-fill: #090909;
+}
+
+.appDialog .text-field,
+.appDialog .text-area,
+.appDialog .combo-box,
+.appDialog .combo-box-base,
+.appDialog .date-picker,
+.appDialog .spinner {
+    -fx-background-color: #B8C0CC;
+    -fx-text-fill: #111318;
+    -fx-prompt-text-fill: #5F6875;
+    -fx-border-color: #8792A1;
+}
+
+.appDialog .text-field:focused,
+.appDialog .text-area:focused,
+.appDialog .combo-box:focused,
+.appDialog .combo-box-base:focused,
+.appDialog .date-picker:focused,
+.appDialog .spinner:focused {
+    -fx-background-color: #C4CBD5;
+    -fx-border-color: #FDB927;
+}
+
+.appDialog .text-area .content {
+    -fx-background-color: #B8C0CC;
+}
+
+.appDialog .text-area:focused .content {
+    -fx-background-color: #C4CBD5;
+}
+
+/* Keep the current sidebar section highlighted while hovered */
+.navButton.navButtonActive,
+.navButton.navButtonActive:hover,
+.navButton.navButtonActive:focused,
+.navButton.navButtonActive:armed {
+    -fx-background-color: #FDB927;
+    -fx-border-color: #552583;
+    -fx-border-width: 0 0 0 4;
+    -fx-text-fill: #090909;
+    -fx-font-weight: bold;
+}
+
+.navButton.navButtonActive .label,
+.navButton.navButtonActive:hover .label,
+.navButton.navButtonActive:focused .label,
+.navButton.navButtonActive:armed .label {
+    -fx-text-fill: #090909;
+}
+
+/* Dashboard */
+/* Dashboard: метрики, аналитические карточки и графики. */
+.dashboardScrollPane,
+.dashboardScrollPane > .viewport {
+    -fx-background-color: #08080B;
+}
+
+.dashboardPage {
+    -fx-background-color: #08080B;
+}
+
+.dashboardMetricRow,
+.dashboardInsightRow {
+    -fx-alignment: stretch;
+}
+
+.dashboardMetricCard,
+.dashboardInsightPanel,
+.dashboardChartPanel {
+    -fx-background-color: #0F0D14;
+    -fx-border-color: #2D1B45;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.dashboardMetricCard {
+    -fx-padding: 12 14;
+    -fx-min-height: 82;
+}
+
+.dashboardInsightPanel {
+    -fx-padding: 12 14;
+    -fx-min-height: 78;
+}
+
+.dashboardChartPanel {
+    -fx-padding: 14;
+}
+
+.dashboardMetricValue {
+    -fx-text-fill: #FDB927;
+    -fx-font-size: 26;
+    -fx-font-weight: bold;
+}
+
+.dashboardInsightValue {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+}
+
+.dashboardChartTitle {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+}
+
+.dashboardChartPanel .chart {
+    -fx-background-color: transparent;
+    -fx-padding: 4 0 0 0;
+}
+
+.dashboardChartPanel .chart-plot-background {
+    -fx-background-color: #08080B;
+}
+
+.dashboardChartPanel .chart-vertical-grid-lines,
+.dashboardChartPanel .chart-horizontal-grid-lines {
+    -fx-stroke: #241934;
+}
+
+.dashboardChartPanel .chart-alternative-row-fill,
+.dashboardChartPanel .chart-alternative-column-fill {
+    -fx-fill: transparent;
+}
+
+.dashboardChartPanel .axis {
+    -fx-tick-label-fill: #C9D1DC;
+}
+
+.dashboardChartPanel .axis-label,
+.dashboardChartPanel .chart-legend-item {
+    -fx-text-fill: #C9D1DC;
+}
+
+.dashboardChartPanel .chart-legend {
+    -fx-background-color: transparent;
+}
+
+.dashboardChartPanel .chart-pie-label {
+    -fx-fill: #E7ECF3;
+    -fx-font-size: 11;
+    -fx-font-weight: bold;
+}
+
+.dashboardChartPanel .chart-pie-label-line {
+    -fx-stroke: #7E8795;
+}
+
+.dashboardChartPanel .default-color0.chart-bar {
+    -fx-bar-fill: #FDB927;
+}
+
+.dashboardChartPanel .default-color1.chart-bar {
+    -fx-bar-fill: #C8102E;
+}
+
+.dashboardChartPanel .default-color2.chart-bar {
+    -fx-bar-fill: #17408B;
+}
+
+.dashboardChartPanel .default-color0.chart-series-line {
+    -fx-stroke: #FDB927;
+}
+
+.dashboardChartPanel .default-color1.chart-series-line {
+    -fx-stroke: #C8102E;
+}
+
+.dashboardChartPanel .default-color2.chart-series-line {
+    -fx-stroke: #2A9D8F;
+}
+
+.dashboardChartPanel .default-color0.chart-line-symbol {
+    -fx-background-color: #FDB927, #08080B;
+}
+
+.dashboardChartPanel .default-color1.chart-line-symbol {
+    -fx-background-color: #C8102E, #08080B;
+}
+
+.dashboardChartPanel .default-color2.chart-line-symbol {
+    -fx-background-color: #2A9D8F, #08080B;
+}
+
+.dashboardChartPanel .default-color0.chart-pie {
+    -fx-pie-color: #FDB927;
+}
+
+.dashboardChartPanel .default-color1.chart-pie {
+    -fx-pie-color: #C8102E;
+}
+
+.dashboardChartPanel .default-color2.chart-pie {
+    -fx-pie-color: #17408B;
+}
+
+.dashboardChartPanel .default-color3.chart-pie {
+    -fx-pie-color: #2A9D8F;
+}
+
+.dashboardChartPanel .default-color4.chart-pie {
+    -fx-pie-color: #8E44AD;
+}
+
+.dashboardChartPanel .default-color5.chart-pie {
+    -fx-pie-color: #F77F00;
+}
+
+/* Match detail and preview scoreboard */
+.gameDetailHeader {
+    -fx-spacing: 12;
+}
+
+.gameDetailCompetitionBar {
+    -fx-padding: 0 2 2 2;
+}
+
+.gameDetailLeagueMark {
+    -fx-background-color: #17408B;
+    -fx-background-radius: 4;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 11;
+    -fx-font-weight: bold;
+    -fx-padding: 3 7;
+}
+
+.gameDetailCompetitionTitle {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 22;
+    -fx-font-weight: bold;
+}
+
+.gameScoreboardCard,
+.matchPreviewScoreboard,
+.matchPreviewMeta {
+    -fx-background-color: #E2E6ED;
+    -fx-border-color: #C0C8D4;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.gameScoreboardCard {
+    -fx-padding: 18 28 20 28;
+}
+
+.matchDateText,
+.matchPreviewDate {
+    -fx-text-fill: #253041;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+    -fx-alignment: center;
+}
+
+.matchRoundText {
+    -fx-text-fill: #6B7482;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.matchStatusText {
+    -fx-text-fill: #111318;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+}
+
+.matchScoreRow {
+    -fx-alignment: center;
+}
+
+.matchTeamBlock {
+    -fx-min-width: 230;
+}
+
+.matchLogoShell {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.matchLogoShell .detailLogoInitials {
+    -fx-font-size: 32;
+}
+
+.matchLogoShell .detailLogoName {
+    -fx-font-size: 11;
+}
+
+.matchTeamName {
+    -fx-text-fill: #192232;
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.matchTeamCity,
+.matchPreviewCity {
+    -fx-text-fill: #7B8492;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.matchScoreCenter {
+    -fx-alignment: center;
+}
+
+.matchScoreText {
+    -fx-text-fill: #202A39;
+    -fx-font-size: 44;
+    -fx-font-weight: bold;
+}
+
+.matchScoreMiniGrid {
+    -fx-padding: 8 18;
+    -fx-border-color: #C0C8D4 transparent #C0C8D4 transparent;
+    -fx-border-width: 1 0 1 0;
+}
+
+.matchScoreMiniHead {
+    -fx-text-fill: #7B8492;
+    -fx-font-size: 11;
+    -fx-font-weight: bold;
+}
+
+.matchScoreMiniValue {
+    -fx-text-fill: #202A39;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.periodScoreList {
+    -fx-padding: 0;
+    -fx-min-width: 116;
+}
+
+.periodScoreRow {
+    -fx-alignment: center;
+    -fx-min-height: 18;
+    -fx-pref-height: 18;
+}
+
+.periodScorePeriod {
+    -fx-text-fill: #7B8492;
+    -fx-font-size: 11;
+    -fx-font-weight: bold;
+    -fx-min-width: 28;
+    -fx-alignment: center-left;
+}
+
+.periodScoreValue {
+    -fx-text-fill: #202A39;
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+    -fx-min-width: 56;
+    -fx-alignment: center;
+}
+
+.matchPreviewScoreboard .periodScoreList {
+    -fx-min-width: 74;
+}
+
+.matchPreviewScoreboard .periodScoreRow {
+    -fx-min-height: 15;
+    -fx-pref-height: 15;
+}
+
+.matchPreviewScoreboard .periodScorePeriod {
+    -fx-font-size: 9;
+    -fx-min-width: 18;
+}
+
+.matchPreviewScoreboard .periodScoreValue {
+    -fx-font-size: 10;
+    -fx-min-width: 40;
+}
+
+.matchArenaText {
+    -fx-text-fill: #5D6674;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.matchPreviewPanel {
+    -fx-min-width: 340;
+    -fx-pref-width: 380;
+}
+
+.matchPreviewMeta {
+    -fx-padding: 10 12;
+}
+
+.matchPreviewScoreboard {
+    -fx-padding: 14 12;
+}
+
+.matchPreviewScoreboard .gamePreviewTeamName {
+    -fx-text-fill: #192232;
+    -fx-font-size: 15;
+}
+
+.matchPreviewScoreboard .gamePreviewScore {
+    -fx-text-fill: #202A39;
+    -fx-font-size: 28;
+}
+
+/* Final statistics page polish */
+.statsHeader .statsModeBar {
+    -fx-alignment: center-left;
+}
+
+.reportExportButton {
+    -fx-font-size: 12;
+    -fx-min-width: 104;
+    -fx-pref-width: 112;
+    -fx-pref-height: 34;
+    -fx-padding: 8 10;
+}
+
+.statsPanel .statsSummaryGrid {
+    -fx-padding: 4 0 10 0;
+}
+
+.statsPanel .compactSummaryCard {
+    -fx-background-color: #15111F;
+    -fx-border-color: #3A2457;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 12 14;
+    -fx-min-height: 78;
+    -fx-pref-height: 78;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.28), 10, 0.18, 0, 2);
+}
+
+.statsPanel .compactSummaryCard:hover {
+    -fx-border-color: #FDB927;
+}
+
+.statsPanel .compactSummaryCard .cardTitle {
+    -fx-text-fill: #C9D1DC;
+    -fx-font-size: 11;
+    -fx-font-weight: bold;
+}
+
+.statsPanel .compactSummaryCard .statsSummaryValue {
+    -fx-text-fill: #FDB927;
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-line-spacing: 1;
+}
+
+.statsModeButton.statsModeButtonActive,
+.statsModeButton.statsModeButtonActive:hover,
+.statsModeButton.statsModeButtonActive:focused,
+.statsModeButton.statsModeButtonActive:armed {
+    -fx-background-color: #FDB927;
+    -fx-border-color: #FDB927;
+    -fx-text-fill: #090909;
+}
+
+.statsModeButton.statsModeButtonActive .label,
+.statsModeButton.statsModeButtonActive:hover .label,
+.statsModeButton.statsModeButtonActive:focused .label,
+.statsModeButton.statsModeButtonActive:armed .label {
+    -fx-text-fill: #090909;
+}
+
+/* Premium purple dashboard theme */
+.root,
+.mainContainer,
+.homePage,
+.teamsDirectoryPage,
+.playersDirectoryPage,
+.gamesDirectoryPage,
+.awardsDirectoryPage,
+.statsPage,
+.teamDetailPage,
+.playerDetailPage,
+.gameDetailPage,
+.awardDetailPage,
+.dashboardPage,
+.dashboardScrollPane,
+.dashboardScrollPane > .viewport {
+    -fx-background-color: radial-gradient(center 50% 0%, radius 95%, #16101F 0%, #09090D 52%, #050508 100%);
+}
+
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom, #0B0B12, #171024);
+    -fx-border-color: #2F2147;
+    -fx-border-width: 0 1 0 0;
+}
+
+.logoBox {
+    -fx-background-color: #10101A;
+    -fx-border-color: #2F2147;
+}
+
+.contentPanel,
+.infoPanel,
+.summaryCard,
+.miniCard,
+.teamDetailHero,
+.playerDetailHero,
+.gameDetailHero,
+.awardDetailHero,
+.gamePreviewPanel,
+.homeUpcomingCard,
+.dashboardMetricCard,
+.dashboardInsightPanel,
+.dashboardChartPanel,
+.statsPanel .compactSummaryCard {
+    -fx-background-color: linear-gradient(to bottom right, #20172D, #12121B);
+    -fx-border-color: #3B2858;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.34), 18, 0.18, 0, 4);
+}
+
+.statsPanel .compactSummaryCard {
+    -fx-min-height: 98;
+    -fx-pref-height: 98;
+    -fx-padding: 18 20;
+}
+
+.statsPanel .compactSummaryCard:hover,
+.contentPanel:hover,
+.infoPanel:hover,
+.dashboardChartPanel:hover {
+    -fx-border-color: #7245A8;
+}
+
+.pageTitle,
+.sectionTitle,
+.dashboardChartTitle,
+.gameDetailCompetitionTitle {
+    -fx-text-fill: #FFFFFF;
+}
+
+.mutedText,
+.cardTitle,
+.homeStatLabel,
+.matchRoundText,
+.teamDetailMeta,
+.playerDetailMeta,
+.awardDetailMeta {
+    -fx-text-fill: #B7B0C9;
+}
+
+.statsPanel .compactSummaryCard .cardTitle {
+    -fx-text-fill: #C8BEDB;
+    -fx-font-size: 12;
+}
+
+.statsPanel .compactSummaryCard .statsSummaryValue,
+.dashboardMetricValue,
+.cardNumber,
+.homeStatNumber,
+.homeStatNumberSmall {
+    -fx-text-fill: #FDB927;
+}
+
+.searchField,
+.text-field,
+.text-area,
+.combo,
+.combo-box,
+.combo-box-base,
+.date-picker,
+.spinner {
+    -fx-background-color: #191722;
+    -fx-text-fill: #F4F1FA;
+    -fx-prompt-text-fill: #8D849F;
+    -fx-background-radius: 8;
+    -fx-border-color: #332447;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 9 14;
+}
+
+.searchField:focused,
+.text-field:focused,
+.text-area:focused,
+.combo:focused,
+.combo-box:focused,
+.combo-box-base:focused,
+.date-picker:focused,
+.spinner:focused {
+    -fx-background-color: #211B2F;
+    -fx-border-color: #7548A9;
+    -fx-effect: dropshadow(gaussian, rgba(117, 72, 169, 0.36), 16, 0.2, 0, 0);
+}
+
+.statsModeButton,
+.socialButton,
+.socialIconButton,
+.addPlayerButton,
+.actionMenu {
+    -fx-background-color: #16121F;
+    -fx-text-fill: #F7F2FF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-color: #56347D;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 10 18;
+}
+
+.statsModeButton:hover,
+.socialButton:hover,
+.socialIconButton:hover,
+.addPlayerButton:hover,
+.actionMenu:hover {
+    -fx-background-color: #241933;
+    -fx-border-color: #8A55C7;
+    -fx-text-fill: #FFFFFF;
+}
+
+.statsModeButton.statsModeButtonActive,
+.statsModeButton.statsModeButtonActive:hover,
+.statsModeButton.statsModeButtonActive:focused,
+.statsModeButton.statsModeButtonActive:armed,
+.navButtonActive,
+.navButtonActive:hover,
+.navButtonActive:focused,
+.navButtonActive:armed {
+    -fx-background-color: #FDB927;
+    -fx-border-color: #FDB927;
+    -fx-text-fill: #09090D;
+}
+
+.statsModeButton.statsModeButtonActive .label,
+.statsModeButton.statsModeButtonActive:hover .label,
+.navButtonActive .label,
+.navButtonActive:hover .label {
+    -fx-text-fill: #09090D;
+}
+
+.navButton {
+    -fx-background-color: transparent;
+    -fx-text-fill: #D8D0E8;
+    -fx-background-radius: 8;
+    -fx-padding: 11 14;
+}
+
+.navButton:hover {
+    -fx-background-color: #20172D;
+    -fx-text-fill: #FFFFFF;
+}
+
+.table-view,
+.teamsDirectoryTable,
+.playersDirectoryTable,
+.gamesDirectoryTable,
+.awardsDirectoryTable,
+.statsDataTable {
+    -fx-background-color: #11111A;
+    -fx-border-color: #3B2858;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.42), 18, 0.18, 0, 4);
+}
+
+.table-view .column-header-background,
+.teamsDirectoryTable .column-header-background,
+.playersDirectoryTable .column-header-background,
+.gamesDirectoryTable .column-header-background,
+.awardsDirectoryTable .column-header-background,
+.statsDataTable .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #5E248C, #321C54);
+    -fx-background-radius: 8 8 0 0;
+    -fx-border-radius: 8 8 0 0;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-size: 44;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent #342744 #261D32 transparent;
+    -fx-border-width: 0 1 1 0;
+}
+
+.table-view .column-header .label,
+.table-view .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
+
+.table-row-cell,
+.teamsDirectoryTable .table-row-cell,
+.playersDirectoryTable .table-row-cell,
+.gamesDirectoryTable .table-row-cell,
+.awardsDirectoryTable .table-row-cell {
+    -fx-background-color: #11111A;
+    -fx-border-color: transparent transparent #2B2736 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-row-cell:odd,
+.teamsDirectoryTable .table-row-cell:odd,
+.playersDirectoryTable .table-row-cell:odd,
+.gamesDirectoryTable .table-row-cell:odd,
+.awardsDirectoryTable .table-row-cell:odd {
+    -fx-background-color: #171620;
+}
+
+.table-row-cell:hover,
+.teamsDirectoryTable .clickableTeamRow:hover,
+.playersDirectoryTable .clickablePlayerRow:hover,
+.gamesDirectoryTable .clickableGameRow:hover,
+.awardsDirectoryTable .clickableAwardRow:hover {
+    -fx-background-color: #211B2F;
+}
+
+.table-row-cell:selected,
+.teamsDirectoryTable .table-row-cell:selected,
+.playersDirectoryTable .table-row-cell:selected,
+.gamesDirectoryTable .table-row-cell:selected,
+.awardsDirectoryTable .table-row-cell:selected {
+    -fx-background-color: #2B1D44;
+    -fx-border-color: transparent transparent #7A4FB2 transparent;
+}
+
+.table-cell,
+.table-view .table-cell {
+    -fx-text-fill: #F4F1FA;
+    -fx-font-size: 13;
+    -fx-padding: 9 12;
+    -fx-border-color: transparent #30293A transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #FFFFFF;
+}
+
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: #0E0E15;
+    -fx-background-radius: 8;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #5E2F8B;
+    -fx-background-radius: 8;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #7C45B4;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 2;
+}
+
+.dashboardChartPanel .chart-plot-background {
+    -fx-background-color: #11111A;
+}
+
+.dashboardChartPanel .chart-vertical-grid-lines,
+.dashboardChartPanel .chart-horizontal-grid-lines {
+    -fx-stroke: #302842;
+}
+
+.summaryMetricCard {
+    -fx-background-color: linear-gradient(to bottom right, #281A3B, #15121F);
+    -fx-border-color: #3B2858;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 18 22;
+    -fx-min-height: 98;
+    -fx-pref-height: 98;
+    -fx-alignment: center-left;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.34), 18, 0.18, 0, 4);
+}
+
+.summaryMetricCard:hover {
+    -fx-border-color: #7245A8;
+    -fx-background-color: linear-gradient(to bottom right, #302047, #181426);
+}
+
+.summaryMetricCard .cardTitle {
+    -fx-text-fill: #C8BEDB;
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+}
+
+.summaryMetricCard .statsSummaryValue {
+    -fx-text-fill: #FDB927;
+    -fx-font-size: 17;
+    -fx-font-weight: bold;
+    -fx-line-spacing: 1;
+}
+
+/* Final action button pass: keeps Add/Edit readable after older table/button rules. */
+.teamDetailActions .actionMenu,
+.playerDetailActions .actionMenu,
+.actionMenu {
+    -fx-background-color: #16121F;
+    -fx-text-fill: #F7F2FF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-color: #56347D;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 10 18;
+}
+
+.teamDetailActions .actionMenu:hover,
+.teamDetailActions .actionMenu:focused,
+.teamDetailActions .actionMenu:showing,
+.playerDetailActions .actionMenu:hover,
+.playerDetailActions .actionMenu:focused,
+.playerDetailActions .actionMenu:showing,
+.actionMenu:hover,
+.actionMenu:focused,
+.actionMenu:showing {
+    -fx-background-color: #241933;
+    -fx-border-color: #8A55C7;
+    -fx-text-fill: #FFFFFF;
+}
+
+.teamDetailActions .actionMenu .label,
+.teamDetailActions .actionMenu:hover .label,
+.teamDetailActions .actionMenu:focused .label,
+.teamDetailActions .actionMenu:showing .label,
+.playerDetailActions .actionMenu .label,
+.playerDetailActions .actionMenu:hover .label,
+.playerDetailActions .actionMenu:focused .label,
+.playerDetailActions .actionMenu:showing .label,
+.actionMenu .label,
+.actionMenu:hover .label,
+.actionMenu:focused .label,
+.actionMenu:showing .label {
+    -fx-text-fill: #F7F2FF;
+    -fx-font-weight: bold;
+}
+
+.teamDetailActions .actionMenu .arrow,
+.playerDetailActions .actionMenu .arrow,
+.actionMenu .arrow {
+    -fx-background-color: #F7F2FF;
+}
+
+.teamDetailActions .dangerActionMenu,
+.playerDetailActions .dangerActionMenu,
+.dangerActionMenu {
+    -fx-background-color: #7A1E32;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-color: #C8102E;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 10 18;
+}
+
+.teamDetailActions .dangerActionMenu:hover,
+.teamDetailActions .dangerActionMenu:focused,
+.teamDetailActions .dangerActionMenu:showing,
+.playerDetailActions .dangerActionMenu:hover,
+.playerDetailActions .dangerActionMenu:focused,
+.playerDetailActions .dangerActionMenu:showing,
+.dangerActionMenu:hover,
+.dangerActionMenu:focused,
+.dangerActionMenu:showing {
+    -fx-background-color: #A02742;
+    -fx-border-color: #E33B57;
+}
+
+.teamDetailActions .dangerActionMenu .label,
+.teamDetailActions .dangerActionMenu:hover .label,
+.teamDetailActions .dangerActionMenu:focused .label,
+.teamDetailActions .dangerActionMenu:showing .label,
+.playerDetailActions .dangerActionMenu .label,
+.playerDetailActions .dangerActionMenu:hover .label,
+.playerDetailActions .dangerActionMenu:focused .label,
+.playerDetailActions .dangerActionMenu:showing .label,
+.dangerActionMenu .label,
+.dangerActionMenu:hover .label,
+.dangerActionMenu:focused .label,
+.dangerActionMenu:showing .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+
+.teamDetailActions .dangerActionMenu .arrow,
+.playerDetailActions .dangerActionMenu .arrow,
+.dangerActionMenu .arrow {
+    -fx-background-color: #FFFFFF;
+}
+
+/* Final Add/Edit pass: action buttons are yellow, choices stay dark. */
+.addPlayerButton,
+.teamDetailActions .actionMenu,
+.playerDetailActions .actionMenu,
+.actionMenu,
+.teamDetailActions .addActionMenu,
+.playerDetailActions .addActionMenu,
+.addActionMenu {
+    -fx-background-color: #FDB927;
+    -fx-text-fill: #090909;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-color: #FDB927;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.addPlayerButton:hover,
+.addPlayerButton:focused,
+.addPlayerButton:armed,
+.teamDetailActions .actionMenu:hover,
+.teamDetailActions .actionMenu:focused,
+.teamDetailActions .actionMenu:showing,
+.teamDetailActions .actionMenu:openvertically,
+.teamDetailActions .actionMenu:armed,
+.playerDetailActions .actionMenu:hover,
+.playerDetailActions .actionMenu:focused,
+.playerDetailActions .actionMenu:showing,
+.playerDetailActions .actionMenu:openvertically,
+.playerDetailActions .actionMenu:armed,
+.actionMenu:hover,
+.actionMenu:focused,
+.actionMenu:showing,
+.actionMenu:openvertically,
+.actionMenu:armed,
+.teamDetailActions .addActionMenu:hover,
+.teamDetailActions .addActionMenu:focused,
+.teamDetailActions .addActionMenu:showing,
+.teamDetailActions .addActionMenu:openvertically,
+.playerDetailActions .addActionMenu:hover,
+.playerDetailActions .addActionMenu:focused,
+.playerDetailActions .addActionMenu:showing,
+.playerDetailActions .addActionMenu:openvertically,
+.addActionMenu:hover,
+.addActionMenu:focused,
+.addActionMenu:showing,
+.addActionMenu:openvertically {
+    -fx-background-color: #E6A91F;
+    -fx-border-color: #FDB927;
+    -fx-text-fill: #090909;
+}
+
+.addPlayerButton .label,
+.teamDetailActions .actionMenu .label,
+.teamDetailActions .actionMenu:hover .label,
+.teamDetailActions .actionMenu:focused .label,
+.teamDetailActions .actionMenu:showing .label,
+.teamDetailActions .actionMenu:openvertically .label,
+.playerDetailActions .actionMenu .label,
+.playerDetailActions .actionMenu:hover .label,
+.playerDetailActions .actionMenu:focused .label,
+.playerDetailActions .actionMenu:showing .label,
+.playerDetailActions .actionMenu:openvertically .label,
+.actionMenu .label,
+.actionMenu:hover .label,
+.actionMenu:focused .label,
+.actionMenu:showing .label,
+.actionMenu:openvertically .label,
+.teamDetailActions .addActionMenu .label,
+.teamDetailActions .addActionMenu:hover .label,
+.teamDetailActions .addActionMenu:focused .label,
+.teamDetailActions .addActionMenu:showing .label,
+.teamDetailActions .addActionMenu:openvertically .label,
+.playerDetailActions .addActionMenu .label,
+.playerDetailActions .addActionMenu:hover .label,
+.playerDetailActions .addActionMenu:focused .label,
+.playerDetailActions .addActionMenu:showing .label,
+.playerDetailActions .addActionMenu:openvertically .label,
+.addActionMenu .label,
+.addActionMenu:hover .label,
+.addActionMenu:focused .label,
+.addActionMenu:showing .label,
+.addActionMenu:openvertically .label {
+    -fx-text-fill: #090909;
+    -fx-font-weight: bold;
+}
+
+.teamDetailActions .actionMenu .arrow,
+.playerDetailActions .actionMenu .arrow,
+.actionMenu .arrow,
+.teamDetailActions .addActionMenu .arrow,
+.playerDetailActions .addActionMenu .arrow,
+.addActionMenu .arrow {
+    -fx-background-color: #090909;
+}
+
+.teamDetailActions .actionMenu > .label,
+.teamDetailActions .actionMenu > .arrow-button,
+.teamDetailActions .actionMenu:showing > .label,
+.teamDetailActions .actionMenu:showing > .arrow-button,
+.playerDetailActions .actionMenu > .label,
+.playerDetailActions .actionMenu > .arrow-button,
+.playerDetailActions .actionMenu:showing > .label,
+.playerDetailActions .actionMenu:showing > .arrow-button,
+.actionMenu > .label,
+.actionMenu > .arrow-button,
+.actionMenu:showing > .label,
+.actionMenu:showing > .arrow-button,
+.actionMenu:openvertically > .label,
+.actionMenu:openvertically > .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.context-menu {
+    -fx-background-color: #B8C0CC;
+    -fx-border-color: #8792A1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.menu-item,
+.menu-item:focused {
+    -fx-background-color: #B8C0CC;
+}
+
+.menu-item:hover,
+.menu-item:focused:hover {
+    -fx-background-color: #C4CBD5;
+}
+
+.menu-item .label,
+.menu-item:focused .label,
+.menu-item:hover .label {
+    -fx-text-fill: #111318;
+}
+
+.context-menu .menu-item,
+.context-menu .menu-item:focused,
+.context-menu .menu-item:armed {
+    -fx-background-color: #B8C0CC;
+}
+
+.context-menu .menu-item:hover,
+.context-menu .menu-item:focused:hover,
+.context-menu .menu-item:armed:hover {
+    -fx-background-color: #C4CBD5;
+}
+
+.context-menu .menu-item .label,
+.context-menu .menu-item:focused .label,
+.context-menu .menu-item:armed .label,
+.context-menu .menu-item:hover .label,
+.context-menu .menu-item:focused:hover .label,
+.context-menu .menu-item:armed:hover .label {
+    -fx-text-fill: #111318;
+}
+
+.combo:showing,
+.combo-box:showing,
+.combo-box-base:showing {
+    -fx-background-color: #FDB927;
+    -fx-border-color: #FDB927;
+}
+
+.combo:showing .list-cell,
+.combo-box:showing .list-cell,
+.combo-box-base:showing .list-cell {
+    -fx-text-fill: #090909;
+}
+
+.combo:showing .arrow,
+.combo-box:showing .arrow,
+.combo-box-base:showing .arrow {
+    -fx-background-color: #090909;
+}
+
+.awardFilterCombo,
+.gameFilterCombo,
+.awardFilterCombo:hover,
+.gameFilterCombo:hover,
+.awardFilterCombo:focused,
+.gameFilterCombo:focused,
+.awardFilterCombo:showing,
+.gameFilterCombo:showing {
+    -fx-background-color: #FDB927;
+    -fx-border-color: #FDB927;
+}
+
+.awardFilterCombo .list-cell,
+.gameFilterCombo .list-cell,
+.awardFilterCombo:hover .list-cell,
+.gameFilterCombo:hover .list-cell,
+.awardFilterCombo:focused .list-cell,
+.gameFilterCombo:focused .list-cell,
+.awardFilterCombo:showing .list-cell,
+.gameFilterCombo:showing .list-cell {
+    -fx-text-fill: #090909;
+}
+
+.awardFilterCombo .arrow,
+.gameFilterCombo .arrow,
+.awardFilterCombo:hover .arrow,
+.gameFilterCombo:hover .arrow,
+.awardFilterCombo:focused .arrow,
+.gameFilterCombo:focused .arrow,
+.awardFilterCombo:showing .arrow,
+.gameFilterCombo:showing .arrow {
+    -fx-background-color: #090909;
+}

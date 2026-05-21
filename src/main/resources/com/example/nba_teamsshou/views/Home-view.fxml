@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Главный экран: hero-блок, краткая статистика, главный матч и ближайшие игры. -->
+<VBox spacing="18.0" styleClass="mainContainer homePage"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.nba_teamsshou.controllers.HomeController">
+    <children>
+        <StackPane minHeight="280.0" prefHeight="280.0" maxHeight="280.0" styleClass="homeHero">
+            <children>
+                <ImageView fx:id="homeHeroImageView"
+                           fitHeight="280.0"
+                           fitWidth="1800.0"
+                           managed="false"
+                           preserveRatio="false"
+                           smooth="true"
+                           visible="false"
+                           styleClass="homeHeroImage"/>
+                <HBox alignment="CENTER_LEFT" spacing="28.0" maxWidth="Infinity" styleClass="homeHeroOverlay">
+                    <children>
+                        <VBox alignment="CENTER_LEFT" spacing="12.0" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label text="NBA SEASON 2025-26" styleClass="homeEyebrow"/>
+                                <Label text="NBA Teams Show" wrapText="true" styleClass="homeHeroTitle"/>
+                                <Label text="Главная панель приложения" styleClass="homeHeroSubtitle"/>
+                            </children>
+                        </VBox>
+                        <VBox alignment="CENTER_RIGHT" spacing="16.0" minWidth="150.0" styleClass="homeStatsRail">
+                            <children>
+                                <VBox alignment="CENTER_RIGHT" spacing="2.0">
+                                    <children>
+                                        <Label fx:id="teamsCountLabel" text="0" styleClass="homeStatNumber"/>
+                                        <Label text="Команды" styleClass="homeStatLabel"/>
+                                    </children>
+                                </VBox>
+                                <VBox alignment="CENTER_RIGHT" spacing="2.0">
+                                    <children>
+                                        <Label fx:id="playersCountLabel" text="0" styleClass="homeStatNumber"/>
+                                        <Label text="Игроки" styleClass="homeStatLabel"/>
+                                    </children>
+                                </VBox>
+                                <VBox alignment="CENTER_RIGHT" spacing="2.0">
+                                    <children>
+                                        <Label fx:id="scheduledGamesLabel" text="0" styleClass="homeStatNumber"/>
+                                        <Label text="Следующие игры" styleClass="homeStatLabel"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </children>
+        </StackPane>
+
+        <HBox alignment="CENTER_LEFT" spacing="18.0" minHeight="138.0" styleClass="homeScoreCard">
+            <children>
+                <Label fx:id="highlightStatusLabel" text="NEXT" styleClass="homeStatusPill"/>
+                <StackPane fx:id="highlightHomeLogoBox" minHeight="72.0" minWidth="72.0"/>
+                <Label fx:id="highlightHomeNameLabel" text="-" styleClass="homeScoreTeamName"/>
+                <Label fx:id="highlightScoreLabel" text="- : -" styleClass="homeScoreText"/>
+                <StackPane fx:id="highlightAwayLogoBox" minHeight="72.0" minWidth="72.0"/>
+                <Label fx:id="highlightAwayNameLabel" text="-" styleClass="homeScoreTeamName"/>
+                <VBox alignment="CENTER_RIGHT" spacing="4.0" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label fx:id="highlightCourtLabel" text="-" styleClass="homeMatchMeta"/>
+                        <Label fx:id="highlightDateLabel" text="-" styleClass="homeMatchDate"/>
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+
+        <VBox spacing="5.0" styleClass="homeSectionHeader">
+            <children>
+                <Label text="Ближайшие матчи" styleClass="sectionTitle"/>
+                <Label fx:id="allGamesLinkLabel" text="Все матчи ->" styleClass="homeAllGamesLabel"/>
+            </children>
+        </VBox>
+
+        <HBox spacing="20.0" maxWidth="Infinity">
+            <children>
+                <VBox spacing="16.0" HBox.hgrow="ALWAYS" styleClass="homeUpcomingCard">
+                    <children>
+                        <Label fx:id="upcomingDateLabel1" text="-" styleClass="homeUpcomingDate"/>
+                        <HBox alignment="CENTER" spacing="18.0">
+                            <children>
+                                <VBox spacing="8.0" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <StackPane fx:id="upcomingHomeLogoBox1" minHeight="62.0" minWidth="62.0"/>
+                                        <Label fx:id="upcomingHomeNameLabel1" text="-" wrapText="true" styleClass="homeUpcomingTeam"/>
+                                    </children>
+                                </VBox>
+                                <Label text="vs" styleClass="homeVsLabel"/>
+                                <VBox alignment="CENTER_RIGHT" spacing="8.0" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <StackPane fx:id="upcomingAwayLogoBox1" minHeight="62.0" minWidth="62.0"/>
+                                        <Label fx:id="upcomingAwayNameLabel1" text="-" wrapText="true" styleClass="homeUpcomingTeam"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+                        <Label fx:id="upcomingTimeLabel1" text="-" maxWidth="Infinity" styleClass="homeUpcomingTime"/>
+                    </children>
+                </VBox>
+                <VBox spacing="16.0" HBox.hgrow="ALWAYS" styleClass="homeUpcomingCard">
+                    <children>
+                        <Label fx:id="upcomingDateLabel2" text="-" styleClass="homeUpcomingDate"/>
+                        <HBox alignment="CENTER" spacing="18.0">
+                            <children>
+                                <VBox spacing="8.0" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <StackPane fx:id="upcomingHomeLogoBox2" minHeight="62.0" minWidth="62.0"/>
+                                        <Label fx:id="upcomingHomeNameLabel2" text="-" wrapText="true" styleClass="homeUpcomingTeam"/>
+                                    </children>
+                                </VBox>
+                                <Label text="vs" styleClass="homeVsLabel"/>
+                                <VBox alignment="CENTER_RIGHT" spacing="8.0" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <StackPane fx:id="upcomingAwayLogoBox2" minHeight="62.0" minWidth="62.0"/>
+                                        <Label fx:id="upcomingAwayNameLabel2" text="-" wrapText="true" styleClass="homeUpcomingTeam"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+                        <Label fx:id="upcomingTimeLabel2" text="-" maxWidth="Infinity" styleClass="homeUpcomingTime"/>
+                    </children>
+                </VBox>
+                <VBox spacing="16.0" HBox.hgrow="ALWAYS" styleClass="homeUpcomingCard">
+                    <children>
+                        <Label fx:id="upcomingDateLabel3" text="-" styleClass="homeUpcomingDate"/>
+                        <HBox alignment="CENTER" spacing="18.0">
+                            <children>
+                                <VBox spacing="8.0" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <StackPane fx:id="upcomingHomeLogoBox3" minHeight="62.0" minWidth="62.0"/>
+                                        <Label fx:id="upcomingHomeNameLabel3" text="-" wrapText="true" styleClass="homeUpcomingTeam"/>
+                                    </children>
+                                </VBox>
+                                <Label text="vs" styleClass="homeVsLabel"/>
+                                <VBox alignment="CENTER_RIGHT" spacing="8.0" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <StackPane fx:id="upcomingAwayLogoBox3" minHeight="62.0" minWidth="62.0"/>
+                                        <Label fx:id="upcomingAwayNameLabel3" text="-" wrapText="true" styleClass="homeUpcomingTeam"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+                        <Label fx:id="upcomingTimeLabel3" text="-" maxWidth="Infinity" styleClass="homeUpcomingTime"/>
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+    </children>
+    <padding>
+        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0"/>
+    </padding>
+</VBox>
